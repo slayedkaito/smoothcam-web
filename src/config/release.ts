@@ -61,5 +61,5 @@ export const APP_INFO = {
     id: "Android 8.0 (Oreo) – Android 17 terbaru",
     en: "Android 8.0 (Oreo) – Latest Android 17",
   },
-  apkSize: "±68 MB",
+  apkSize: "113 MB",
 } as const;

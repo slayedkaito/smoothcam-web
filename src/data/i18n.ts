@@ -135,7 +135,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       "RILIS 04 DESEMBER 2026 • 15:00 WIB",
       "HORIZON LOCK 360°",
       "CINEMATIC BOKEH f/1.4–f/16",
-      "ANDROID 8.0 – 17 • ±68 MB",
+      "ANDROID 8.0 – 17 • 113 MB",
       "8 MODE KAMERA PRO",
       "FIRST-LAUNCH HARDWARE AUDIT",
     ],
@@ -160,9 +160,9 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       resetPreview: "Reset",
       releasedHeadline: "SmoothCam v5.0 siap diunduh sekarang",
       releasedDesc:
-        "Pasang langsung di HP Android Anda (Android 8.0 Oreo hingga Android 17 terbaru • Ukuran ±68 MB).",
+        "Pasang langsung di HP Android Anda (Android 8.0 Oreo hingga Android 17 terbaru • Ukuran 113 MB).",
       downloadCta: "Download SmoothCam v5.0 (APK)",
-      trustLine: "Gratis • Bebas Iklan • ±68 MB",
+      trustLine: "Gratis • Bebas Iklan • 113 MB",
       placeholderHintPrefix: "Link saat ini masih menggunakan placeholder",
       placeholderHintMiddle: "Nanti cukup ganti konstanta",
       placeholderHintIn: "di",
@@ -204,7 +204,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         },
         {
           label: "Estimasi Ukuran",
-          value: "±68 MB",
+          value: "113 MB",
           sub: "Ringan & siap dipasang",
         },
         {
@@ -522,7 +522,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       "RELEASING DEC 04, 2026 • 15:00 WIB (UTC+7)",
       "360° HORIZON LOCK",
       "REAL-TIME CINEMATIC BOKEH f/1.4–f/16",
-      "ANDROID 8.0 – 17 • ~68 MB",
+      "ANDROID 8.0 – 17 • 113 MB",
       "8 PRO CAMERA MODES",
       "FIRST-LAUNCH HARDWARE AUDIT",
     ],
@@ -547,9 +547,9 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       resetPreview: "Reset",
       releasedHeadline: "SmoothCam v5.0 is ready to download",
       releasedDesc:
-        "Install directly on your Android device (Android 8.0 Oreo through latest Android 17 • ~68 MB).",
+        "Install directly on your Android device (Android 8.0 Oreo through latest Android 17 • 113 MB).",
       downloadCta: "Download SmoothCam v5.0 (APK)",
-      trustLine: "Free • No Ads • ~68 MB",
+      trustLine: "Free • No Ads • 113 MB",
       placeholderHintPrefix: "Download link currently uses placeholder",
       placeholderHintMiddle: "Replace the",
       placeholderHintIn: "constant in",
@@ -591,7 +591,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         },
         {
           label: "Est. APK Size",
-          value: "~68 MB",
+          value: "113 MB",
           sub: "Lightweight & fast install",
         },
         {

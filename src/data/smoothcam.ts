@@ -199,7 +199,7 @@ export const SUMMARY_CARDS = [
   },
   {
     label: "Estimasi Ukuran",
-    value: "±68 MB",
+    value: "113 MB",
     sub: "Ringan & siap dipasang",
   },
   {
