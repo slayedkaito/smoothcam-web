@@ -20,7 +20,7 @@
  *    rebuild & deploy dalam ~1 menit).
  */
 export const DOWNLOAD_URL =
-  "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.0/SmoothCam_v5_Elliowz.Amiaxf_arm64.apk";
+  "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.1/SmoothCam_v5.1_EllioWz.Amiaxf.apk";
 
 /**
  * Link Komunitas & Channel Update Telegram Resmi SmoothCam.
