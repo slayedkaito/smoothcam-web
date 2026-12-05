@@ -112,8 +112,8 @@ export default function ShowcaseGridSection() {
               </div>
               <p className="mt-2 max-w-[200px] text-xs leading-relaxed text-white/75">
                 {locale === "id"
-                  ? "Bokeh real-time f/1.4–f/16.0 dengan MiDaS v2.1 / Depth Anything V2 & Fake LOG."
-                  : "Real-time f/1.4–f/16.0 bokeh with MiDaS v2.1 / Depth Anything V2 & Fake LOG."}
+                  ? "Bokeh real-time hingga f/16.0 dengan tap rack focus & face tracking."
+                  : "Real-time bokeh up to f/16.0 with tap rack focus & face tracking."}
               </p>
               <a
                 href="#mode-kamera"
@@ -146,10 +146,10 @@ export default function ShowcaseGridSection() {
               <div className="mt-2 font-display text-3xl font-bold tracking-tight sm:text-4xl">
                 360° LOCK
               </div>
-              <p className="mt-2 text-white/75 max-w-[210px] text-xs">
+              <p className="mt-2 max-w-[210px] text-xs text-white/75">
                 {locale === "id"
-                  ? "EISv3, Soft EIS giroskop, dan Horizon Lock 360° penuh."
-                  : "EISv3, gyro Soft EIS & full 360° Horizon Lock."}
+                  ? "Hardware OIS/EIS, Soft EIS giroskop, dan Horizon Lock penuh."
+                  : "Hardware OIS/EIS, gyro Soft EIS & full Horizon Lock."}
               </p>
             </div>
           </div>

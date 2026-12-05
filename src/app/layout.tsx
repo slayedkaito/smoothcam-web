@@ -33,19 +33,19 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SMOOTHCAM v5.0 — Liquid Glass Camera for Android",
+  title: "SMOOTHCAM v5.1 — Liquid Glass Camera for Android",
   description:
-    "Aplikasi kamera Android SmoothCam v5.0 (Liquid Glass). Desain editorial kontras tinggi dengan stabilisasi Horizon Lock 360°, mode sinematik real-time, dan kontrol Pro penuh.",
+    "Aplikasi kamera Android SmoothCam v5.1 (Liquid Glass). Desain editorial kontras tinggi dengan stabilisasi Horizon Lock 360°, mode sinematik real-time, dan kontrol Pro penuh.",
   keywords: [
     "SmoothCam",
-    "SmoothCam v5.0",
+    "SmoothCam v5.1",
     "Liquid Glass",
     "Kamera Android",
     "Horizon Lock 360",
     "Cinematic Camera Android",
   ],
   openGraph: {
-    title: "SMOOTHCAM v5.0 — Liquid Glass",
+    title: "SMOOTHCAM v5.1 — Liquid Glass",
     description:
       "Kamera Android dengan antarmuka kaca cair halus, perekaman super stabil, bokeh sinematik real-time, dan kontrol manual lengkap.",
     type: "website",

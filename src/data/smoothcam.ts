@@ -189,7 +189,7 @@ export const CAMERA_MODES: CameraModeItem[] = [
 export const SUMMARY_CARDS = [
   {
     label: "Nama Aplikasi",
-    value: "SmoothCam v5.0",
+    value: "SmoothCam v5.1",
     sub: "Edisi Liquid Glass",
   },
   {
@@ -199,7 +199,7 @@ export const SUMMARY_CARDS = [
   },
   {
     label: "Estimasi Ukuran",
-    value: "113 MB",
+    value: "115 MB",
     sub: "Ringan & siap dipasang",
   },
   {

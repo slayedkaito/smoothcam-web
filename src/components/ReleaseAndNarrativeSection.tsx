@@ -17,6 +17,7 @@ import { Reveal } from "@/components/Reveal";
 import {
   APP_INFO,
   DOWNLOAD_URL,
+  RELEASE_CHANGELOG_V51,
   RELEASE_DISPLAY_DATE,
   RELEASE_TIMESTAMP,
   TELEGRAM_CHANNEL_URL,
@@ -357,6 +358,31 @@ export default function ReleaseAndNarrativeSection() {
                 <ExternalLink className="h-3 w-3 opacity-60" />
               </a>
             </div>
+          </div>
+
+          {/* v5.1 Release Changelog */}
+          <div className="mt-6 border-t border-[var(--border-hairline)] pt-5">
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+              <span className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--fg)]">
+                {locale === "id"
+                  ? "Changelog Rilis v5.1"
+                  : "Release v5.1 Changelog"}
+              </span>
+              <span className="font-mono text-[11px] text-[var(--fg-muted)]">
+                ARM64 + ARMv7 (32-bit) • {APP_INFO.apkSize}
+              </span>
+            </div>
+            <ul className="grid gap-1.5 text-xs leading-relaxed text-[var(--fg-secondary)] sm:grid-cols-2">
+              {RELEASE_CHANGELOG_V51.map((entry) => (
+                <li key={entry} className="flex items-start gap-2">
+                  <span
+                    aria-hidden="true"
+                    className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--fg)]"
+                  />
+                  <span>{entry}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </Reveal>

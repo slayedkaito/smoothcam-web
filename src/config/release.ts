@@ -53,13 +53,25 @@ export const UNLOCK_QUERY_PARAM = "unlock";
  * Ringkasan informasi aplikasi SmoothCam v5.0.
  */
 export const APP_INFO = {
-  name: "SmoothCam v5.0",
+  name: "SmoothCam v5.1",
   edition: "Liquid Glass",
-  fullName: "SmoothCam v5.0 (Liquid Glass)",
-  version: "5.0",
+  fullName: "SmoothCam v5.1 (Liquid Glass)",
+  version: "5.1",
   platform: {
     id: "Android 8.0 (Oreo) – Android 17 terbaru",
     en: "Android 8.0 (Oreo) – Latest Android 17",
   },
-  apkSize: "113 MB",
+  apkSize: "115 MB",
 } as const;
+
+export const RELEASE_CHANGELOG_V51 = [
+  "Fixed Force 4K HAL",
+  "Fixed Over Denoise by Tuning MainActivity ISP",
+  "Fixed Camera Mirror",
+  "Added 32bit ARMv7 (armeabi-v7a) with native library TensorFlow Lite",
+  "Added Mirror button",
+  "Added MGC Style 3-Strip Rolling-Shutter, bigger buffer ring, Soft Gyro 4x (8192 sample + online bias calibration)",
+  "Added OEM EIS Video Stream keys (Qualcomm EISv3/Realtime, Samsung VDIS/Super Steady, OPPO/OnePlus/Realme Super Stabilization)",
+  "Added optimization for entry-level devices",
+  "Fixed bitmap blur, onRelease onPause/onDestroy",
+] as const;
