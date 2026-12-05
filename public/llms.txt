@@ -1,0 +1,40 @@
+# SmoothCam v5.1 (Liquid Glass)
+
+> Official Android camera app featuring a Liquid Glass UI, 360-degree Horizon Lock stabilization, real-time cinematic bokeh, full Pro manual controls, and automatic hardware optimization.
+
+- Official Website: https://smoothcam.web.id/
+- Official APK Download (v5.1): https://github.com/slayedkaito/smoothcam-web/releases/download/V5.1/SmoothCam_v5.1_EllioWz.Amiaxf.apk
+- Version: 5.1 (Liquid Glass Edition)
+- Platform: Android 8.0 (Oreo) to Android 17
+- Architectures: ARM64 (arm64-v8a) & 32-bit ARMv7 (armeabi-v7a)
+- APK Size: 115 MB
+- Price: Free (No Ads)
+- Creators: EllioWz & AmiaXf
+- Telegram Group: https://t.me/smoothcam1
+- Telegram Update Channel: https://t.me/smoothcam
+
+## 8 Camera Modes
+1. **Time-Lapse**: 2x, 5x, 10x, 15x, 30x, and 60x speed presets with smooth auto-exposure.
+2. **Slo-Mo**: High-frame-rate 120 / 240 fps capture on supported devices.
+3. **Cinematic**: Real-time bokeh (f/1.4 to f/16.0), tap-to-focus rack focus, face tracking, and selectable AI or Lite engine.
+4. **Video**: 720p to 4K (24/25/30/60 fps), 0.6x ultrawide switching, smooth zoom, and full stabilization.
+5. **Photo**: 4:3, 16:9, 1:1, and Full aspect ratios, Live Motion Photo, automatic 3-shot HDR, flash, and Liquid Glass Watermark.
+6. **Portrait**: Layered background blur with AI depth or lightweight mode.
+7. **Pro**: Full manual ISO, Shutter Speed, Exposure (EV), White Balance (WB), and Manual Focus (MF) for both Photo and Video.
+8. **Filter**: Curated real-time color presets.
+
+## Key Engineering Features
+- **First-Launch Hardware Audit**: Automatically benchmarks CPU, GPU, RAM, motion sensors, video encoders, and camera lenses on first launch to enable Lite Mode on entry-level phones or Full AI on flagships.
+- **Stabilization & Horizon Lock**: Hardware OIS/EIS, real-time gyro Soft EIS (Soft Gyro 4x, 8192 samples + online bias calibration), OEM EIS stream keys (Qualcomm, Samsung VDIS/Super Steady, OPPO/OnePlus/Realme), and ±45° / 360° Horizon Lock.
+- **Diagnostics & Tools**: Composition grid, tilt leveler (waterpass), live luminance histogram, and exportable camera capability report.
+
+## Changelog v5.1
+- Fixed Force 4K HAL
+- Fixed Over Denoise by Tuning MainActivity ISP
+- Fixed Camera Mirror
+- Added 32bit ARMv7 (armeabi-v7a) with native library TensorFlow Lite
+- Added Mirror button
+- Added MGC Style 3-Strip Rolling-Shutter, bigger buffer ring, Soft Gyro 4x (8192 sample + online bias calibration)
+- Added OEM EIS Video Stream keys (Qualcomm EISv3/Realtime, Samsung VDIS/Super Steady, OPPO/OnePlus/Realme Super Stabilization)
+- Added optimization for entry-level devices
+- Fixed bitmap blur, onRelease onPause/onDestroy
