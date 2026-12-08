@@ -23,6 +23,17 @@ export const DOWNLOAD_URL =
   "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.1/SmoothCam_v5.1_EllioWz.Amiaxf.apk";
 
 /**
+ * Link download opsional untuk versi uji coba / eksperimental (v5.2 Unstable).
+ */
+export const UNSTABLE_DOWNLOAD_URL =
+  "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.2/SmoothCam_v5.2.Unstable._Elliowz.AmiaXf.apk";
+
+export const UNSTABLE_VERSION = {
+  version: "5.2",
+  apkSize: "115.6 MB",
+} as const;
+
+/**
  * Link Komunitas & Channel Update Telegram Resmi SmoothCam.
  */
 export const TELEGRAM_GROUP_URL = "https://t.me/smoothcam1";

@@ -38,6 +38,8 @@ export interface TranslationDictionary {
     releasedDesc: string;
     downloadCta: string;
     trustLine: string;
+    unstableCta: string;
+    unstableNote: string;
     placeholderHintPrefix: string;
     placeholderHintMiddle: string;
     placeholderHintIn: string;
@@ -163,6 +165,9 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         "Pasang langsung di HP Android Anda (Android 8.0 Oreo hingga Android 17 terbaru • Ukuran 115 MB).",
       downloadCta: "Download SmoothCam v5.1 (APK)",
       trustLine: "Gratis • Bebas Iklan • 115 MB",
+      unstableCta: "Download v5.2 Unstable (APK)",
+      unstableNote:
+        "Uji coba (115,6 MB) • Baru: Custom EIS Session ID • Bug: Live Photo",
       placeholderHintPrefix: "Link saat ini masih menggunakan placeholder",
       placeholderHintMiddle: "Nanti cukup ganti konstanta",
       placeholderHintIn: "di",
@@ -550,6 +555,9 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         "Install directly on your Android device (Android 8.0 Oreo through latest Android 17 • 115 MB).",
       downloadCta: "Download SmoothCam v5.1 (APK)",
       trustLine: "Free • No Ads • 115 MB",
+      unstableCta: "Download v5.2 Unstable (APK)",
+      unstableNote:
+        "Experimental (115.6 MB) • New: Custom EIS Session ID • Known bug: Live Photo",
       placeholderHintPrefix: "Download link currently uses placeholder",
       placeholderHintMiddle: "Replace the",
       placeholderHintIn: "constant in",

@@ -23,6 +23,7 @@ import {
   TELEGRAM_CHANNEL_URL,
   TELEGRAM_GROUP_URL,
   UNLOCK_QUERY_PARAM,
+  UNSTABLE_DOWNLOAD_URL,
 } from "@/config/release";
 
 interface CountdownParts {
@@ -252,6 +253,22 @@ export default function ReleaseAndNarrativeSection() {
                 <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--fg-muted)]">
                   <ShieldCheck className="h-4 w-4 text-[var(--fg)]" />
                   {t.hero.trustLine}
+                </span>
+              </div>
+
+              {/* Secondary smaller download button for v5.2 (Unstable) */}
+              <div className="flex flex-col items-start gap-2 pt-1 sm:flex-row sm:items-center sm:gap-3">
+                <a
+                  href={UNSTABLE_DOWNLOAD_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-[var(--border-hairline)] bg-[var(--bg)] px-4 py-2 text-xs font-medium uppercase tracking-[0.06em] text-[var(--fg-secondary)] transition-colors duration-200 hover:border-[var(--border-strong)] hover:text-[var(--fg)]"
+                >
+                  <FlaskConical className="h-3.5 w-3.5" />
+                  <span>{t.hero.unstableCta}</span>
+                </a>
+                <span className="text-[11px] leading-snug text-[var(--fg-muted)]">
+                  {t.hero.unstableNote}
                 </span>
               </div>
 
