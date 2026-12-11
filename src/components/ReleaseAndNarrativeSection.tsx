@@ -16,8 +16,9 @@ import { useLanguage } from "@/components/LanguageProvider";
 import { Reveal } from "@/components/Reveal";
 import {
   APP_INFO,
+  DOWNLOAD_SHA256,
   DOWNLOAD_URL,
-  RELEASE_CHANGELOG_V51,
+  RELEASE_CHANGELOG_V53,
   RELEASE_DISPLAY_DATE,
   RELEASE_TIMESTAMP,
   TELEGRAM_CHANNEL_URL,
@@ -377,20 +378,20 @@ export default function ReleaseAndNarrativeSection() {
             </div>
           </div>
 
-          {/* v5.1 Release Changelog */}
+          {/* v5.3 Release Changelog */}
           <div className="mt-6 border-t border-[var(--border-hairline)] pt-5">
             <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
               <span className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--fg)]">
                 {locale === "id"
-                  ? "Changelog Rilis v5.1"
-                  : "Release v5.1 Changelog"}
+                  ? "Changelog Rilis v5.3"
+                  : "Release v5.3 Changelog"}
               </span>
               <span className="font-mono text-[11px] text-[var(--fg-muted)]">
                 ARM64 + ARMv7 (32-bit) • {APP_INFO.apkSize}
               </span>
             </div>
             <ul className="grid gap-1.5 text-xs leading-relaxed text-[var(--fg-secondary)] sm:grid-cols-2">
-              {RELEASE_CHANGELOG_V51.map((entry) => (
+              {RELEASE_CHANGELOG_V53.map((entry) => (
                 <li key={entry} className="flex items-start gap-2">
                   <span
                     aria-hidden="true"
@@ -400,6 +401,9 @@ export default function ReleaseAndNarrativeSection() {
                 </li>
               ))}
             </ul>
+            <div className="mt-3 break-all font-mono text-[10px] text-[var(--fg-muted)]">
+              SHA-256: <span className="select-all">{DOWNLOAD_SHA256}</span>
+            </div>
           </div>
         </div>
       </Reveal>

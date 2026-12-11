@@ -133,11 +133,11 @@ export interface TranslationDictionary {
 export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
   id: {
     marquee: [
-      "SMOOTHCAM v5.1 // LIQUID GLASS",
+      "SMOOTHCAM v5.3 // LIQUID GLASS",
       "RILIS 04 DESEMBER 2026 • 15:00 WIB",
       "HORIZON LOCK 360°",
       "CINEMATIC BOKEH f/1.4–f/16",
-      "ANDROID 8.0 – 17 • 115 MB",
+      "ANDROID 8.0 – 17 • 119 MB",
       "8 MODE KAMERA PRO",
       "FIRST-LAUNCH HARDWARE AUDIT",
     ],
@@ -160,11 +160,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       releasedBadge: "Sudah Dirilis!",
       previewBadge: "Mode Uji Coba (?unlock=1)",
       resetPreview: "Reset",
-      releasedHeadline: "SmoothCam v5.1 siap diunduh sekarang",
+      releasedHeadline: "SmoothCam v5.3 siap diunduh sekarang",
       releasedDesc:
-        "Pasang langsung di HP Android Anda (Android 8.0 Oreo hingga Android 17 terbaru • Ukuran 115 MB).",
-      downloadCta: "Download SmoothCam v5.1 (APK)",
-      trustLine: "Gratis • Bebas Iklan • 115 MB",
+        "Pasang langsung di HP Android Anda (Android 8.0 Oreo hingga Android 17 terbaru • Ukuran 119 MB).",
+      downloadCta: "Download SmoothCam v5.3 (APK)",
+      trustLine: "Gratis • Bebas Iklan • 119 MB",
       unstableCta: "Download v5.2 Unstable (APK)",
       unstableNote:
         "Uji coba (115,6 MB) • Baru: Custom EIS Session ID • Bug: Live Photo",
@@ -199,7 +199,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       cards: [
         {
           label: "Nama Aplikasi",
-          value: "SmoothCam v5.1",
+          value: "SmoothCam v5.3",
           sub: "Edisi Liquid Glass",
         },
         {
@@ -209,7 +209,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         },
         {
           label: "Estimasi Ukuran",
-          value: "115 MB",
+          value: "119 MB",
           sub: "Ringan & siap dipasang",
         },
         {
@@ -224,7 +224,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       titleLead: "Satu Aplikasi untuk",
       titleAccent: "Semua Gaya Momen",
       subtitle:
-        "Klik setiap mode di bawah untuk melihat detail fitur dan simulasi pengaturannya di antarmuka SmoothCam v5.1.",
+        "Klik setiap mode di bawah untuk melihat detail fitur dan simulasi pengaturannya di antarmuka SmoothCam v5.3.",
       tabListAria: "Pilihan Mode Kamera SmoothCam",
       simPrefix: "Simulasi",
       ratioPrefix: "RASIO",
@@ -405,7 +405,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       auditBadge: "Pemeriksaan Spesifikasi Otomatis",
       auditTitle: "Menyesuaikan Kemampuan HP Sejak Pertama Dibuka",
       auditDesc:
-        "Saat pertama kali dibuka setelah di-install, SmoothCam v5.1 memeriksa kekuatan prosesor, grafis, RAM, sensor gerak, kemampuan perekam video, serta daftar lensa secara menyeluruh sebelum masuk ke kamera.",
+        "Saat pertama kali dibuka setelah di-install, SmoothCam v5.3 memeriksa kekuatan prosesor, grafis, RAM, sensor gerak, kemampuan perekam video, serta daftar lensa secara menyeluruh sebelum masuk ke kamera.",
       lightDeviceTitle: "Perangkat Ringan",
       lightDeviceDescPrefix: "Otomatis memakai",
       lightDeviceStrong: "Mode Lite",
@@ -509,9 +509,9 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
     },
     footer: {
       badge: "Tentang & Kredit Resmi",
-      title: "Di Balik Layar SmoothCam v5.1",
+      title: "Di Balik Layar SmoothCam v5.3",
       subtitle:
-        "Terima kasih kepada tim pengembang, penguji perangkat, dan seluruh pendukung yang mewujudkan rilis SmoothCam v5.1 (Liquid Glass).",
+        "Terima kasih kepada tim pengembang, penguji perangkat, dan seluruh pendukung yang mewujudkan rilis SmoothCam v5.3 (Liquid Glass).",
       communityLabel: "Komunitas & Update Resmi Telegram",
       joinGroup: "Gabung Grup Telegram (t.me/smoothcam1)",
       joinChannel: "Channel Update (t.me/smoothcam)",
@@ -523,11 +523,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
   },
   en: {
     marquee: [
-      "SMOOTHCAM v5.1 // LIQUID GLASS",
+      "SMOOTHCAM v5.3 // LIQUID GLASS",
       "RELEASING DEC 04, 2026 • 15:00 WIB (UTC+7)",
       "360° HORIZON LOCK",
       "REAL-TIME CINEMATIC BOKEH f/1.4–f/16",
-      "ANDROID 8.0 – 17 • 115 MB",
+      "ANDROID 8.0 – 17 • 119 MB",
       "8 PRO CAMERA MODES",
       "FIRST-LAUNCH HARDWARE AUDIT",
     ],
@@ -550,11 +550,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       releasedBadge: "Released Now!",
       previewBadge: "Preview Mode (?unlock=1)",
       resetPreview: "Reset",
-      releasedHeadline: "SmoothCam v5.1 is ready to download",
+      releasedHeadline: "SmoothCam v5.3 is ready to download",
       releasedDesc:
-        "Install directly on your Android device (Android 8.0 Oreo through latest Android 17 • 115 MB).",
-      downloadCta: "Download SmoothCam v5.1 (APK)",
-      trustLine: "Free • No Ads • 115 MB",
+        "Install directly on your Android device (Android 8.0 Oreo through latest Android 17 • 119 MB).",
+      downloadCta: "Download SmoothCam v5.3 (APK)",
+      trustLine: "Free • No Ads • 119 MB",
       unstableCta: "Download v5.2 Unstable (APK)",
       unstableNote:
         "Experimental (115.6 MB) • New: Custom EIS Session ID • Known bug: Live Photo",
@@ -589,7 +589,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       cards: [
         {
           label: "App Name",
-          value: "SmoothCam v5.1",
+          value: "SmoothCam v5.3",
           sub: "Liquid Glass Edition",
         },
         {
@@ -599,7 +599,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         },
         {
           label: "Est. APK Size",
-          value: "115 MB",
+          value: "119 MB",
           sub: "Lightweight & fast install",
         },
         {
@@ -614,7 +614,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       titleLead: "One Camera App for",
       titleAccent: "Every Visual Story",
       subtitle:
-        "Click any mode below to inspect its capabilities and try the live SmoothCam v5.1 interface simulation.",
+        "Click any mode below to inspect its capabilities and try the live SmoothCam v5.3 interface simulation.",
       tabListAria: "SmoothCam Camera Mode Tabs",
       simPrefix: "Simulation",
       ratioPrefix: "RATIO",
@@ -795,7 +795,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       auditBadge: "First-Launch Hardware Audit",
       auditTitle: "Adapts Automatically to Your Phone's Power",
       auditDesc:
-        "On your very first launch after installation, SmoothCam v5.1 runs a complete check of your processor, GPU, RAM, motion sensors, video encoders, and camera lenses before opening the viewfinder.",
+        "On your very first launch after installation, SmoothCam v5.3 runs a complete check of your processor, GPU, RAM, motion sensors, video encoders, and camera lenses before opening the viewfinder.",
       lightDeviceTitle: "Entry & Mid-Range Phones",
       lightDeviceDescPrefix: "Automatically enables",
       lightDeviceStrong: "Lite Mode",
@@ -899,9 +899,9 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
     },
     footer: {
       badge: "About & Official Credits",
-      title: "Behind SmoothCam v5.1",
+      title: "Behind SmoothCam v5.3",
       subtitle:
-        "Huge thanks to the creators, device testers, and community supporters who made SmoothCam v5.1 (Liquid Glass) possible.",
+        "Huge thanks to the creators, device testers, and community supporters who made SmoothCam v5.3 (Liquid Glass) possible.",
       communityLabel: "Official Telegram Community & Updates",
       joinGroup: "Join Telegram Group (t.me/smoothcam1)",
       joinChannel: "Update Channel (t.me/smoothcam)",

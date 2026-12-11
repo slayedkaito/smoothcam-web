@@ -20,7 +20,10 @@
  *    rebuild & deploy dalam ~1 menit).
  */
 export const DOWNLOAD_URL =
-  "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.1/SmoothCam_v5.1_EllioWz.Amiaxf.apk";
+  "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.3/SmoothCam_v5.3_Elliowz.AmiaXf.1.apk";
+
+export const DOWNLOAD_SHA256 =
+  "edd1cc714498ffc3212850b9893b6b45476d271758a57612541d732c2569b28a";
 
 /**
  * Link download opsional untuk versi uji coba / eksperimental (v5.2 Unstable).
@@ -64,25 +67,21 @@ export const UNLOCK_QUERY_PARAM = "unlock";
  * Ringkasan informasi aplikasi SmoothCam v5.0.
  */
 export const APP_INFO = {
-  name: "SmoothCam v5.1",
+  name: "SmoothCam v5.3",
   edition: "Liquid Glass",
-  fullName: "SmoothCam v5.1 (Liquid Glass)",
-  version: "5.1",
+  fullName: "SmoothCam v5.3 (Liquid Glass)",
+  version: "5.3",
   platform: {
     id: "Android 8.0 (Oreo) – Android 17 terbaru",
     en: "Android 8.0 (Oreo) – Latest Android 17",
   },
-  apkSize: "115 MB",
+  apkSize: "119 MB",
 } as const;
 
-export const RELEASE_CHANGELOG_V51 = [
-  "Fixed Force 4K HAL",
-  "Fixed Over Denoise by Tuning MainActivity ISP",
-  "Fixed Camera Mirror",
-  "Added 32bit ARMv7 (armeabi-v7a) with native library TensorFlow Lite",
-  "Added Mirror button",
-  "Added MGC Style 3-Strip Rolling-Shutter, bigger buffer ring, Soft Gyro 4x (8192 sample + online bias calibration)",
-  "Added OEM EIS Video Stream keys (Qualcomm EISv3/Realtime, Samsung VDIS/Super Steady, OPPO/OnePlus/Realme Super Stabilization)",
-  "Added optimization for entry-level devices",
-  "Fixed bitmap blur, onRelease onPause/onDestroy",
+export const RELEASE_CHANGELOG_V53 = [
+  "New Gallery with built-in Photo & Video Editor",
+  "Live Photo adjustment support in Photo Editor",
+  "Added Recycle Bin for deleted photos & videos",
+  "Added UI 26 Mode",
+  "General stability improvements & bug fixes",
 ] as const;

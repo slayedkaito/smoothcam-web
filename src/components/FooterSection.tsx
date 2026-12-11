@@ -93,7 +93,7 @@ export default function FooterSection() {
             </div>
             <ul className="space-y-2 text-sm text-[var(--footer-muted)]">
               {[
-                { href: "#top", label: "SMOOTHCAM v5.1" },
+                { href: "#top", label: "SMOOTHCAM v5.3" },
                 { href: "#rilis", label: t.nav.releaseStatus },
                 { href: "#ringkasan", label: t.nav.summary },
                 { href: "#mode-kamera", label: t.nav.modes },

@@ -253,7 +253,7 @@ export default function CameraModesSection() {
 
                 {activeId === "photo" && (
                   <div className="absolute bottom-2.5 right-2.5 z-20 border border-white/20 bg-black/80 px-2.5 py-1 font-mono text-[10px] text-white/85">
-                    SmoothCam v5.1 • {activeMode.simSub}
+                    SmoothCam v5.3 • {activeMode.simSub}
                   </div>
                 )}
               </div>
