@@ -18,7 +18,7 @@ import {
   APP_INFO,
   DOWNLOAD_SHA256,
   DOWNLOAD_URL,
-  RELEASE_CHANGELOG_V53,
+  RELEASE_CHANGELOG_V60,
   RELEASE_DISPLAY_DATE,
   RELEASE_TIMESTAMP,
   TELEGRAM_CHANNEL_URL,
@@ -378,20 +378,20 @@ export default function ReleaseAndNarrativeSection() {
             </div>
           </div>
 
-          {/* v5.3 Release Changelog */}
+          {/* v6.0 Release Changelog */}
           <div className="mt-6 border-t border-[var(--border-hairline)] pt-5">
             <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
               <span className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--fg)]">
                 {locale === "id"
-                  ? "Changelog Rilis v5.3"
-                  : "Release v5.3 Changelog"}
+                  ? "Changelog Rilis v6.0 (Alpha)"
+                  : "Release v6.0 (Alpha) Changelog"}
               </span>
               <span className="font-mono text-[11px] text-[var(--fg-muted)]">
                 ARM64 + ARMv7 (32-bit) • {APP_INFO.apkSize}
               </span>
             </div>
             <ul className="grid gap-1.5 text-xs leading-relaxed text-[var(--fg-secondary)] sm:grid-cols-2">
-              {RELEASE_CHANGELOG_V53.map((entry) => (
+              {RELEASE_CHANGELOG_V60.map((entry) => (
                 <li key={entry} className="flex items-start gap-2">
                   <span
                     aria-hidden="true"

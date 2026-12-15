@@ -20,10 +20,10 @@
  *    rebuild & deploy dalam ~1 menit).
  */
 export const DOWNLOAD_URL =
-  "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.3/SmoothCam_v5.3_Elliowz.AmiaXf.1.apk";
+  "https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0/SmoothCam_v6.0.Alpha_Elliowz.AmiaXf.1.apk";
 
 export const DOWNLOAD_SHA256 =
-  "edd1cc714498ffc3212850b9893b6b45476d271758a57612541d732c2569b28a";
+  "bc77ae7fd343df7b40e8ce3544f9aa8663e9d2c41c543be6138f711c28a721ad";
 
 /**
  * Link download opsional untuk versi uji coba / eksperimental (v5.2 Unstable).
@@ -67,21 +67,19 @@ export const UNLOCK_QUERY_PARAM = "unlock";
  * Ringkasan informasi aplikasi SmoothCam v5.0.
  */
 export const APP_INFO = {
-  name: "SmoothCam v5.3",
+  name: "SmoothCam v6.0",
   edition: "Liquid Glass",
-  fullName: "SmoothCam v5.3 (Liquid Glass)",
-  version: "5.3",
+  fullName: "SmoothCam v6.0 (Liquid Glass)",
+  version: "6.0",
   platform: {
     id: "Android 8.0 (Oreo) – Android 17 terbaru",
     en: "Android 8.0 (Oreo) – Latest Android 17",
   },
-  apkSize: "119 MB",
+  apkSize: "140 MB",
 } as const;
 
-export const RELEASE_CHANGELOG_V53 = [
-  "New Gallery with built-in Photo & Video Editor",
-  "Live Photo adjustment support in Photo Editor",
-  "Added Recycle Bin for deleted photos & videos",
-  "Added UI 26 Mode",
-  "General stability improvements & bug fixes",
+export const RELEASE_CHANGELOG_V60 = [
+  "SmoothCam v6.0 Alpha release (latest build & updates)",
+  "Includes v5.3 features (Gallery with Photo & Video Editor, Live Photo Adjust, Recycle Bin, UI 26 Mode)",
+  "General stability & performance improvements",
 ] as const;
