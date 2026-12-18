@@ -8,6 +8,7 @@ import {
   Download,
   ExternalLink,
   FlaskConical,
+  Heart,
   Megaphone,
   Send,
   ShieldAlert,
@@ -17,6 +18,7 @@ import { useLanguage } from "@/components/LanguageProvider";
 import { Reveal } from "@/components/Reveal";
 import {
   APP_INFO,
+  DONATE_URL,
   DOWNLOAD_SHA256,
   DOWNLOAD_URL,
   RELEASE_CHANGELOG_V60,
@@ -272,6 +274,29 @@ export default function ReleaseAndNarrativeSection() {
                 <span className="text-[11px] leading-snug text-[var(--fg-muted)]">
                   {t.hero.unstableNote}
                 </span>
+              </div>
+
+              {/* Developer Donation Box (Saweria) */}
+              <div className="flex flex-col justify-between gap-4 border border-[var(--border-hairline)] bg-[var(--bg)] p-4 sm:flex-row sm:items-center sm:p-5">
+                <div className="space-y-1">
+                  <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.12em] text-[var(--fg)]">
+                    <Heart className="h-3.5 w-3.5 text-rose-500" />
+                    <span>{t.hero.donateTitle}</span>
+                  </div>
+                  <p className="text-xs leading-relaxed text-[var(--fg-secondary)]">
+                    {t.hero.donateDesc}
+                  </p>
+                </div>
+                <a
+                  href={DONATE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.08em] text-[var(--fg)] transition-colors duration-200 hover:bg-[var(--fg)] hover:text-[var(--bg)]"
+                >
+                  <Heart className="h-3.5 w-3.5" />
+                  <span>{t.hero.donateCta}</span>
+                  <ExternalLink className="h-3 w-3 opacity-60" />
+                </a>
               </div>
 
               {placeholderNotice && (

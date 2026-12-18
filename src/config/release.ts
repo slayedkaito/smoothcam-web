@@ -31,6 +31,11 @@ export const DOWNLOAD_SHA256 =
 export const UNSTABLE_DOWNLOAD_URL =
   "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.2/SmoothCam_v5.2.Unstable._Elliowz.AmiaXf.apk";
 
+/**
+ * Link donasi resmi developer SmoothCam (Saweria).
+ */
+export const DONATE_URL = "https://saweria.co/elliowz";
+
 export const UNSTABLE_VERSION = {
   version: "5.2",
   apkSize: "115.6 MB",
