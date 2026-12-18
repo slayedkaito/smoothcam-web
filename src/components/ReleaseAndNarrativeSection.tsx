@@ -10,6 +10,7 @@ import {
   FlaskConical,
   Megaphone,
   Send,
+  ShieldAlert,
   ShieldCheck,
 } from "lucide-react";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -348,6 +349,20 @@ export default function ReleaseAndNarrativeSection() {
               </div>
             </div>
           )}
+
+          {/* Official Website Anti-Impersonation Warning */}
+          <div
+            role="alert"
+            className="mt-6 flex items-start gap-3 border border-amber-500/60 bg-amber-500/10 p-4 text-amber-950 dark:border-amber-400/45 dark:bg-amber-400/10 dark:text-amber-100"
+          >
+            <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-amber-600 dark:text-amber-300" />
+            <div className="space-y-1 text-xs leading-relaxed">
+              <div className="font-bold uppercase tracking-[0.12em]">
+                {t.hero.officialWarningTitle}
+              </div>
+              <p className="opacity-90">{t.hero.officialWarningBody}</p>
+            </div>
+          </div>
 
           {/* Telegram Community & Channel Links */}
           <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border-hairline)] pt-5">

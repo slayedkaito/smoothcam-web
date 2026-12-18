@@ -58,6 +58,9 @@ export interface TranslationDictionary {
     zoomHints: string[];
     shutterAria: string;
     lensTitlePrefix: string;
+    officialWarningShort: string;
+    officialWarningTitle: string;
+    officialWarningBody: string;
   };
   summary: {
     badge: string;
@@ -190,6 +193,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       zoomHints: ["Ultrawide", "Utama", "Tele Halus"],
       shutterAria: "Simulasi tombol rana",
       lensTitlePrefix: "Lensa aktif:",
+      officialWarningShort:
+        "PERINGATAN: smoothcam.web.id adalah satu-satunya web resmi developer SmoothCam. Waspada situs tiruan & penipuan!",
+      officialWarningTitle: "PERINGATAN: SATU-SATUNYA WEBSITE RESMI",
+      officialWarningBody:
+        "smoothcam.web.id adalah satu-satunya situs resmi dari developer SmoothCam (EllioWz & AmiaXf). Hati-hati terhadap situs tiruan, link palsu, atau pihak yang mengaku sebagai developer. Unduh APK hanya melalui halaman ini atau GitHub Releases resmi kami.",
     },
     summary: {
       badge: "Ringkasan Aplikasi",
@@ -580,6 +588,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       zoomHints: ["Ultrawide", "Main", "Smooth Tele"],
       shutterAria: "Simulate shutter button",
       lensTitlePrefix: "Active lens:",
+      officialWarningShort:
+        "WARNING: smoothcam.web.id is the only official SmoothCam developer website. Beware of fake sites & impersonators!",
+      officialWarningTitle: "WARNING: ONLY OFFICIAL DEVELOPER WEBSITE",
+      officialWarningBody:
+        "smoothcam.web.id is the only official website from the SmoothCam developers (EllioWz & AmiaXf). Beware of clone sites, spoofed links, or anyone impersonating the developer. Download the APK only from this site or our official GitHub Releases.",
     },
     summary: {
       badge: "App Overview",
