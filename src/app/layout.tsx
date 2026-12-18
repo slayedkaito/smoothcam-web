@@ -188,7 +188,9 @@ export default function RootLayout({
   return (
     <html
       lang="id"
-      className={`${spaceGrotesk.variable} ${plusJakarta.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable} scroll-smooth`}
+      data-theme="dark"
+      suppressHydrationWarning
+      className={`dark ${spaceGrotesk.variable} ${plusJakarta.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable} scroll-smooth`}
     >
       <head>
         <link rel="preconnect" href="https://api.fontshare.com" />

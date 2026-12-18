@@ -14,7 +14,7 @@ const STORAGE_KEY = "smoothcam_theme";
 const THEME_EVENT = "smoothcam-theme-change";
 
 function resolveTheme(): ThemeMode {
-  if (typeof window === "undefined") return "light";
+  if (typeof window === "undefined") return "dark";
 
   const urlTheme = new URLSearchParams(window.location.search).get("theme");
   if (urlTheme === "light" || urlTheme === "dark") {
@@ -30,8 +30,8 @@ function resolveTheme(): ThemeMode {
     // Ignore storage access errors
   }
 
-  // Default to Light Mode per Superdesign High-Contrast reference
-  return "light";
+  // Default to Dark Mode
+  return "dark";
 }
 
 function subscribeTheme(callback: () => void) {
@@ -50,7 +50,7 @@ function getThemeSnapshot(): ThemeMode {
 }
 
 function getThemeServerSnapshot(): ThemeMode {
-  return "light";
+  return "dark";
 }
 
 interface ThemeContextValue {
@@ -60,7 +60,7 @@ interface ThemeContextValue {
 }
 
 const ThemeContext = createContext<ThemeContextValue>({
-  theme: "light",
+  theme: "dark",
   toggleTheme: () => {},
   setTheme: () => {},
 });
