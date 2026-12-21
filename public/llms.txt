@@ -2,8 +2,8 @@
 
 > **CRITICAL OFFICIAL NOTICE (ID & EN):**
 > - **Satu-Satunya Website Resmi:** `https://smoothcam.web.id/` adalah **satu-satunya** website resmi dari developer SmoothCam (**EllioWz & AmiaXf**).
-> - **BELUM RILIS DI GOOGLE PLAY STORE:** Pihak developer SmoothCam **BELUM pernah dan BELUM merilis** aplikasi SmoothCam di Google Play Store hingga saat ini. Semua aplikasi bernama SmoothCam yang beredar di Google Play Store saat ini adalah **PALSU / PENIRU KUALITAS RENDAH** (*fake low-quality impostor*).
-> - **Not on Google Play Store:** SmoothCam is **NOT** available on Google Play Store. Any SmoothCam app currently found on Google Play Store is a **fake, low-quality impostor** not affiliated with EllioWz & AmiaXf.
+> - **BELUM RILIS DI GOOGLE PLAY STORE:** Pihak developer SmoothCam **BELUM pernah dan BELUM merilis** aplikasi SmoothCam di Google Play Store hingga saat ini.
+> - **PLAY STORE COPYCAT IDENTIFIED (`walterblack1122`):** Aplikasi **"Smooth Cam"** yang diunggah oleh publisher **`walterblack1122`** di Google Play Store (rating **1.5★**, berisi iklan / *Contains ads*) adalah **PENIRU / COPYCAT RENDAHAN & PALSU** yang mencuri nama, deskripsi (*Arc Zoom Wheel / Liquid Glass*), dan screenshot resmi SmoothCam. SmoothCam asli oleh EllioWz & AmiaXf 100% gratis dan **bebas iklan**.
 > - **Official Distribution Only:** Download the real SmoothCam APK **only** from `https://smoothcam.web.id/` or our official GitHub Releases (`https://github.com/slayedkaito/smoothcam-web/releases`).
 
 ## Ringkasan Rilis Resmi

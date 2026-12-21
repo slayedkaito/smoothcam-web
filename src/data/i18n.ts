@@ -199,10 +199,10 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       shutterAria: "Simulasi tombol rana",
       lensTitlePrefix: "Lensa aktif:",
       officialWarningShort:
-        "PERINGATAN: smoothcam.web.id adalah satu-satunya web resmi SmoothCam. Kami BELUM rilis di Google Play Store — yang ada di Play Store saat ini adalah PENIRU kualitas rendah!",
-      officialWarningTitle: "PERINGATAN: SATU-SATUNYA WEBSITE RESMI & BELUM ADA DI PLAY STORE",
+        "PERINGATAN: smoothcam.web.id adalah satu-satunya web resmi SmoothCam. Kami BELUM rilis di Play Store — 'Smooth Cam' oleh walterblack1122 (1.5★, ada iklan) adalah PENIRU/COPYCAT!",
+      officialWarningTitle: "PERINGATAN: SATU-SATUNYA WEBSITE RESMI & WASPADA COPYCAT DI PLAY STORE",
       officialWarningBody:
-        "smoothcam.web.id adalah satu-satunya situs resmi dari developer SmoothCam (EllioWz & AmiaXf). Kami BELUM merilis SmoothCam di Google Play Store—aplikasi yang beredar di Play Store saat ini adalah PENIRU kualitas rendah / palsu. Unduh APK resmi hanya melalui website ini atau GitHub Releases kami.",
+        "smoothcam.web.id adalah satu-satunya situs resmi dari developer SmoothCam (EllioWz & AmiaXf). Kami BELUM merilis SmoothCam di Google Play Store. Aplikasi 'Smooth Cam' oleh publisher 'walterblack1122' di Play Store (rating 1.5★ & berisi iklan) adalah PENIRU / COPYCAT kualitas rendah yang mencuri nama, deskripsi, dan screenshot kami. Unduh APK asli & bebas iklan hanya di sini.",
       donateTitle: "Dukung Pengembangan SmoothCam",
       donateDesc:
         "SmoothCam gratis dan bebas iklan. Jika aplikasi ini bermanfaat, Anda bisa traktir kopi atau dukung developer lewat Saweria.",
@@ -600,10 +600,10 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       shutterAria: "Simulate shutter button",
       lensTitlePrefix: "Active lens:",
       officialWarningShort:
-        "WARNING: smoothcam.web.id is the only official SmoothCam website. We have NOT released on Google Play Store — anything on Play Store right now is a low-quality IMPOSTOR!",
-      officialWarningTitle: "WARNING: ONLY OFFICIAL WEBSITE & NOT ON PLAY STORE",
+        "WARNING: smoothcam.web.id is the only official SmoothCam site. NOT on Play Store — 'Smooth Cam' by walterblack1122 (1.5★, Contains ads) is a fake COPYCAT!",
+      officialWarningTitle: "WARNING: ONLY OFFICIAL WEBSITE & PLAY STORE COPYCAT ALERT",
       officialWarningBody:
-        "smoothcam.web.id is the only official website from the SmoothCam developers (EllioWz & AmiaXf). We have NOT released SmoothCam on Google Play Store yet—any app currently on Play Store is a low-quality IMPOSTOR / fake clone. Download the official APK only from this site or our GitHub Releases.",
+        "smoothcam.web.id is the only official website from the SmoothCam developers (EllioWz & AmiaXf). We have NOT released on Google Play Store yet. The 'Smooth Cam' listing by 'walterblack1122' on Play Store (1.5★ rating, Contains ads) is a shameless low-quality COPYCAT that stole our name, description, and screenshots. Download the real ad-free APK only here.",
       donateTitle: "Support SmoothCam Development",
       donateDesc:
         "SmoothCam is free and ad-free. If you enjoy using it, you can support the developers via Saweria.",

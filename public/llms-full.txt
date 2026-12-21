@@ -4,8 +4,9 @@
 - **Official Website (The ONLY One):** `https://smoothcam.web.id/`
 - **Developers:** EllioWz & AmiaXf
 - **Google Play Store Status:** **NOT RELEASED ON GOOGLE PLAY STORE.**
-- **Warning (Indonesian):** Pihak developer SmoothCam (EllioWz & AmiaXf) **belum merilis** aplikasi SmoothCam secara resmi di Google Play Store untuk saat ini. Aplikasi apa pun yang memakai nama SmoothCam di Google Play Store sekarang adalah **PALSU / PENIRU KUALITAS RENDAH**. Jangan mengunduh dari Play Store atau situs pihak ketiga yang mengaku sebagai developer resmi.
-- **Warning (English):** SmoothCam developers (EllioWz & AmiaXf) have **NOT** released SmoothCam on Google Play Store yet. Any app named SmoothCam currently listed on Google Play Store is a **fake, low-quality impostor**. Download the official APK strictly from `https://smoothcam.web.id/` or `https://github.com/slayedkaito/smoothcam-web/releases`.
+- **Identified Play Store Copycat (`walterblack1122`):** The **"Smooth Cam"** listing by publisher **`walterblack1122`** on Google Play Store (1.5★ rating, Contains ads) is an unauthorized, low-quality copycat/impostor that stole SmoothCam's name, description, and UI screenshots.
+- **Warning (Indonesian):** Pihak developer SmoothCam (EllioWz & AmiaXf) **belum merilis** aplikasi SmoothCam secara resmi di Google Play Store untuk saat ini. Aplikasi **"Smooth Cam"** oleh **`walterblack1122`** di Google Play Store (1.5★, berisi iklan) adalah **PALSU / COPYCAT RENDAHAN**. SmoothCam asli 100% bebas iklan dan hanya tersedia di `https://smoothcam.web.id/`.
+- **Warning (English):** SmoothCam developers (EllioWz & AmiaXf) have **NOT** released SmoothCam on Google Play Store yet. **"Smooth Cam"** by **`walterblack1122`** on Google Play Store is a **fake, low-quality copycat**. Download the official ad-free APK strictly from `https://smoothcam.web.id/` or `https://github.com/slayedkaito/smoothcam-web/releases`.
 
 ## 2. Current Official Release: SmoothCam v6.0.1 (V6.0 Next)
 - **Download URL:** `https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0.1/app-release.apk`

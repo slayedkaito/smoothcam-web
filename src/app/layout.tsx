@@ -53,6 +53,8 @@ export const metadata: Metadata = {
     "SmoothCam",
     "SmoothCam resmi",
     "SmoothCam Play Store palsu",
+    "Smooth Cam walterblack1122",
+    "walterblack1122 copycat",
     "SmoothCam belum rilis Play Store",
     "SmoothCam v6.0.1",
     "SmoothCam V6.0 Next",
@@ -124,7 +126,7 @@ const STRUCTURED_DATA = {
       name: APP_INFO.fullName,
       alternateName: ["SmoothCam", "SmoothCam Liquid Glass", "SmoothCam V6.0 Next", "SmoothCam APK"],
       disambiguatingDescription:
-        "Official SmoothCam Android app by EllioWz & AmiaXf. NOT available on Google Play Store yet; any app named SmoothCam on Google Play Store is a fake, low-quality impostor. Only distributed via https://smoothcam.web.id/ and GitHub slayedkaito/smoothcam-web.",
+        "Official SmoothCam Android app by EllioWz & AmiaXf (100% free, no ads). NOT available on Google Play Store yet. The 'Smooth Cam' listing by publisher 'walterblack1122' on Google Play Store (1.5 stars, Contains ads) is an unauthorized, low-quality copycat/impostor that stole SmoothCam's name, description, and screenshots. Only distributed via https://smoothcam.web.id/ and GitHub slayedkaito/smoothcam-web.",
       operatingSystem: "Android 8.0 - Android 17",
       applicationCategory: "PhotographyApplication",
       softwareVersion: APP_INFO.version,
@@ -176,7 +178,7 @@ const STRUCTURED_DATA = {
           name: "Apakah SmoothCam sudah ada di Google Play Store? Apakah SmoothCam di Play Store asli?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `Tidak. Developer resmi SmoothCam (EllioWz & AmiaXf) BELUM merilis SmoothCam di Google Play Store untuk saat ini. Aplikasi bernama SmoothCam yang ada di Google Play Store saat ini adalah PALSU / PENIRU kualitas rendah. Satu-satunya situs resmi untuk mengunduh APK asli adalah ${SITE_URL}.`,
+            text: `Tidak. Developer resmi SmoothCam (EllioWz & AmiaXf) BELUM merilis SmoothCam di Google Play Store untuk saat ini. Aplikasi 'Smooth Cam' oleh publisher 'walterblack1122' di Google Play Store (rating 1.5 bintang & berisi iklan) adalah PALSU / PENIRU (copycat) kualitas rendah yang mencuri nama, deskripsi, dan screenshot SmoothCam. Satu-satunya situs resmi untuk mengunduh APK asli bebas iklan adalah ${SITE_URL}.`,
           },
         },
         {
@@ -184,7 +186,7 @@ const STRUCTURED_DATA = {
           name: "Is SmoothCam available on Google Play Store?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `No. SmoothCam has NOT been officially released on Google Play Store yet. Any app using the SmoothCam name on Google Play Store right now is a fake, low-quality impostor. The only official website to download SmoothCam is ${SITE_URL}.`,
+            text: `No. SmoothCam has NOT been officially released on Google Play Store yet. The 'Smooth Cam' app by 'walterblack1122' on Google Play Store (1.5-star rating, Contains ads) is a fake, low-quality copycat that stole SmoothCam's name, copy, and screenshots. The only official ad-free website to download SmoothCam is ${SITE_URL}.`,
           },
         },
         {

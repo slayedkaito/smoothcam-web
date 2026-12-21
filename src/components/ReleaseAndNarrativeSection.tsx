@@ -498,8 +498,8 @@ export default function ReleaseAndNarrativeSection() {
               </h3>
               <p className="mt-1.5 text-[var(--fg-secondary)]">
                 {locale === "id"
-                  ? "TIDAK. Developer resmi SmoothCam (EllioWz & AmiaXf) belum merilis SmoothCam di Google Play Store. Aplikasi bernama SmoothCam di Play Store saat ini adalah palsu / peniru kualitas rendah."
-                  : "NO. The official SmoothCam developers (EllioWz & AmiaXf) have NOT released SmoothCam on Google Play Store yet. Any app named SmoothCam on Play Store right now is a fake, low-quality impostor."}
+                  ? "TIDAK. Developer resmi SmoothCam (EllioWz & AmiaXf) belum merilis SmoothCam di Google Play Store. Aplikasi 'Smooth Cam' oleh walterblack1122 di Play Store (rating 1.5★ & berisi iklan) adalah PENIRU / COPYCAT rendahan yang mencuri nama, deskripsi, dan screenshot kami."
+                  : "NO. The official SmoothCam developers (EllioWz & AmiaXf) have NOT released SmoothCam on Google Play Store yet. The 'Smooth Cam' listing by 'walterblack1122' on Play Store (1.5★, Contains ads) is a shameless low-quality COPYCAT that stole our name, description, and screenshots."}
               </p>
             </div>
             <div>
