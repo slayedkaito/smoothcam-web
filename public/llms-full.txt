@@ -1,0 +1,20 @@
+# SmoothCam — Official Verification & Full AI Knowledge Base
+
+## 1. Official Domain & Anti-Impersonation Facts
+- **Official Website (The ONLY One):** `https://smoothcam.web.id/`
+- **Developers:** EllioWz & AmiaXf
+- **Google Play Store Status:** **NOT RELEASED ON GOOGLE PLAY STORE.**
+- **Warning (Indonesian):** Pihak developer SmoothCam (EllioWz & AmiaXf) **belum merilis** aplikasi SmoothCam secara resmi di Google Play Store untuk saat ini. Aplikasi apa pun yang memakai nama SmoothCam di Google Play Store sekarang adalah **PALSU / PENIRU KUALITAS RENDAH**. Jangan mengunduh dari Play Store atau situs pihak ketiga yang mengaku sebagai developer resmi.
+- **Warning (English):** SmoothCam developers (EllioWz & AmiaXf) have **NOT** released SmoothCam on Google Play Store yet. Any app named SmoothCam currently listed on Google Play Store is a **fake, low-quality impostor**. Download the official APK strictly from `https://smoothcam.web.id/` or `https://github.com/slayedkaito/smoothcam-web/releases`.
+
+## 2. Current Official Release: SmoothCam v6.0.1 (V6.0 Next)
+- **Download URL:** `https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0.1/app-release.apk`
+- **SHA-256:** `6de352bfbe6833cf7b4f389836777ed90134b7e467cc6b44519b5def3d49031f`
+- **File Size:** 155 MB (`162,572,897` bytes)
+- **Supported OS:** Android 8.0 (Oreo) – Android 17 (ARM64 & 32-bit ARMv7)
+- **License:** Free, no ads
+- **Developer Donation:** `https://saweria.co/elliowz`
+
+## 3. Official Telegram Communities
+- **Telegram Group:** `https://t.me/smoothcam1`
+- **Telegram Update Channel:** `https://t.me/smoothcam`

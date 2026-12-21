@@ -48,17 +48,19 @@ export const metadata: Metadata = {
     template: "%s | SmoothCam",
   },
   description:
-    "Download SmoothCam v6.0.1 (Liquid Glass) APK resmi untuk Android 8.0–17 (ARM64 & ARMv7, 155 MB). Dilengkapi 8 mode kamera, New Gallery dengan Photo & Video Editor, Recycle Bin, UI 26 Mode, serta stabilisasi Horizon Lock 360°.",
+    "Website resmi satu-satunya SmoothCam v6.0.1 (V6.0 Next) oleh EllioWz & AmiaXf. PERINGATAN: SmoothCam BELUM rilis di Google Play Store — aplikasi SmoothCam di Play Store saat ini adalah PALSU / peniru kualitas rendah. Download APK resmi hanya di smoothcam.web.id.",
   keywords: [
     "SmoothCam",
+    "SmoothCam resmi",
+    "SmoothCam Play Store palsu",
+    "SmoothCam belum rilis Play Store",
     "SmoothCam v6.0.1",
+    "SmoothCam V6.0 Next",
     "SmoothCam Liquid Glass",
-    "Download SmoothCam APK",
+    "Download SmoothCam APK resmi",
+    "smoothcam.web.id",
     "Aplikasi Kamera Android",
-    "Kamera Stabil Android",
     "Horizon Lock 360 Android",
-    "Cinematic Video Camera Android",
-    "Pro Camera APK ARM64 ARMv7",
   ],
   authors: [{ name: "EllioWz" }, { name: "AmiaXf" }],
   creator: "EllioWz & AmiaXf",
@@ -78,9 +80,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "SmoothCam v6.0.1 (Liquid Glass) — Kamera Android Sinematik & Stabil",
+    title: "SmoothCam v6.0.1 (V6.0 Next) — Satu-Satunya Website Resmi",
     description:
-      "Aplikasi kamera Android dengan antarmuka Liquid Glass, 8 mode kamera lengkap, Gallery & Editor bawaan, Horizon Lock 360°, dan kontrol manual Pro. Gratis untuk Android 8.0–17.",
+      "Satu-satunya situs resmi SmoothCam (EllioWz & AmiaXf). Kami BELUM merilis di Google Play Store — aplikasi di Play Store saat ini adalah peniru kualitas rendah. Unduh APK resmi Android 8.0–17 hanya di smoothcam.web.id.",
     url: SITE_URL,
     siteName: "SmoothCam",
     type: "website",
@@ -89,9 +91,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SmoothCam v6.0.1 (Liquid Glass) — Android Camera App",
+    title: "SmoothCam v6.0.1 (V6.0 Next) — Official Website Only",
     description:
-      "8 mode kamera lengkap, Photo & Video Editor bawaan, bokeh sinematik real-time, Horizon Lock 360°, dan kontrol Pro manual untuk Android 8.0–17.",
+      "Official SmoothCam site (smoothcam.web.id). We have NOT released on Google Play Store — any SmoothCam app on Play Store is a fake low-quality impostor.",
   },
 };
 
@@ -113,14 +115,16 @@ const STRUCTURED_DATA = {
       url: SITE_URL,
       name: "SmoothCam",
       description:
-        "Situs resmi aplikasi kamera Android SmoothCam v6.0.1 (Liquid Glass).",
+        "Satu-satunya situs resmi aplikasi kamera Android SmoothCam oleh EllioWz & AmiaXf. SmoothCam BELUM rilis di Google Play Store; aplikasi di Play Store saat ini adalah peniru palsu.",
       inLanguage: ["id-ID", "en-US"],
     },
     {
       "@type": "SoftwareApplication",
       "@id": `${SITE_URL}/#app`,
       name: APP_INFO.fullName,
-      alternateName: ["SmoothCam", "SmoothCam Liquid Glass", "SmoothCam APK"],
+      alternateName: ["SmoothCam", "SmoothCam Liquid Glass", "SmoothCam V6.0 Next", "SmoothCam APK"],
+      disambiguatingDescription:
+        "Official SmoothCam Android app by EllioWz & AmiaXf. NOT available on Google Play Store yet; any app named SmoothCam on Google Play Store is a fake, low-quality impostor. Only distributed via https://smoothcam.web.id/ and GitHub slayedkaito/smoothcam-web.",
       operatingSystem: "Android 8.0 - Android 17",
       applicationCategory: "PhotographyApplication",
       softwareVersion: APP_INFO.version,
@@ -169,10 +173,26 @@ const STRUCTURED_DATA = {
         },
         {
           "@type": "Question",
+          name: "Apakah SmoothCam sudah ada di Google Play Store? Apakah SmoothCam di Play Store asli?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Tidak. Developer resmi SmoothCam (EllioWz & AmiaXf) BELUM merilis SmoothCam di Google Play Store untuk saat ini. Aplikasi bernama SmoothCam yang ada di Google Play Store saat ini adalah PALSU / PENIRU kualitas rendah. Satu-satunya situs resmi untuk mengunduh APK asli adalah ${SITE_URL}.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is SmoothCam available on Google Play Store?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `No. SmoothCam has NOT been officially released on Google Play Store yet. Any app using the SmoothCam name on Google Play Store right now is a fake, low-quality impostor. The only official website to download SmoothCam is ${SITE_URL}.`,
+          },
+        },
+        {
+          "@type": "Question",
           name: "Di mana link download resmi dan komunitas Telegram SmoothCam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `File APK resmi SmoothCam v6.0.1 dapat diunduh melalui situs resmi ${SITE_URL}, dan komunitas resminya tersedia di grup Telegram ${TELEGRAM_GROUP_URL} serta channel update ${TELEGRAM_CHANNEL_URL}.`,
+            text: `Satu-satunya website resmi SmoothCam adalah ${SITE_URL}. File APK resmi SmoothCam v6.0.1 dapat diunduh langsung melalui ${SITE_URL} atau GitHub Releases resmi slayedkaito/smoothcam-web, dan komunitas resminya tersedia di grup Telegram ${TELEGRAM_GROUP_URL} serta channel update ${TELEGRAM_CHANNEL_URL}.`,
           },
         },
       ],

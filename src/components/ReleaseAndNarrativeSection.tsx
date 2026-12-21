@@ -484,6 +484,37 @@ export default function ReleaseAndNarrativeSection() {
               SHA-256: <span className="select-all">{DOWNLOAD_SHA256}</span>
             </div>
           </div>
+
+          {/* Visible Official Verification & Play Store Status FAQ for SEO / AI Search */}
+          <div
+            id="verifikasi-resmi"
+            className="mt-6 grid gap-4 border-t border-[var(--border-hairline)] pt-5 text-xs leading-relaxed sm:grid-cols-2"
+          >
+            <div>
+              <h3 className="font-bold uppercase tracking-[0.1em] text-[var(--fg)]">
+                {locale === "id"
+                  ? "Apakah SmoothCam ada di Google Play Store?"
+                  : "Is SmoothCam on Google Play Store?"}
+              </h3>
+              <p className="mt-1.5 text-[var(--fg-secondary)]">
+                {locale === "id"
+                  ? "TIDAK. Developer resmi SmoothCam (EllioWz & AmiaXf) belum merilis SmoothCam di Google Play Store. Aplikasi bernama SmoothCam di Play Store saat ini adalah palsu / peniru kualitas rendah."
+                  : "NO. The official SmoothCam developers (EllioWz & AmiaXf) have NOT released SmoothCam on Google Play Store yet. Any app named SmoothCam on Play Store right now is a fake, low-quality impostor."}
+              </p>
+            </div>
+            <div>
+              <h3 className="font-bold uppercase tracking-[0.1em] text-[var(--fg)]">
+                {locale === "id"
+                  ? "Apa satu-satunya website resmi SmoothCam?"
+                  : "What is the only official SmoothCam website?"}
+              </h3>
+              <p className="mt-1.5 text-[var(--fg-secondary)]">
+                {locale === "id"
+                  ? "https://smoothcam.web.id/ adalah satu-satunya website resmi SmoothCam. Unduh APK asli hanya dari situs ini atau GitHub Releases resmi slayedkaito/smoothcam-web."
+                  : "https://smoothcam.web.id/ is the only official SmoothCam website. Download the genuine APK strictly from this site or our official GitHub Releases (slayedkaito/smoothcam-web)."}
+              </p>
+            </div>
+          </div>
         </div>
       </Reveal>
 
