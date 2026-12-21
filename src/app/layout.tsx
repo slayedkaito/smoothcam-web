@@ -8,7 +8,7 @@ import {
 import {
   APP_INFO,
   DOWNLOAD_URL,
-  RELEASE_CHANGELOG_V60,
+  RELEASE_CHANGELOG_V601,
   TELEGRAM_CHANNEL_URL,
   TELEGRAM_GROUP_URL,
 } from "@/config/release";
@@ -44,14 +44,14 @@ const SITE_URL = "https://smoothcam.web.id";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "SmoothCam v6.0 (Liquid Glass) — Aplikasi Kamera Android Pro & Stabil",
+    default: "SmoothCam v6.0.1 (Liquid Glass) — Aplikasi Kamera Android Pro & Stabil",
     template: "%s | SmoothCam",
   },
   description:
-    "Download SmoothCam v6.0 (Liquid Glass) APK resmi untuk Android 8.0–17 (ARM64 & ARMv7, 140 MB). Dilengkapi 8 mode kamera, New Gallery dengan Photo & Video Editor, Recycle Bin, UI 26 Mode, serta stabilisasi Horizon Lock 360°.",
+    "Download SmoothCam v6.0.1 (Liquid Glass) APK resmi untuk Android 8.0–17 (ARM64 & ARMv7, 155 MB). Dilengkapi 8 mode kamera, New Gallery dengan Photo & Video Editor, Recycle Bin, UI 26 Mode, serta stabilisasi Horizon Lock 360°.",
   keywords: [
     "SmoothCam",
-    "SmoothCam v6.0",
+    "SmoothCam v6.0.1",
     "SmoothCam Liquid Glass",
     "Download SmoothCam APK",
     "Aplikasi Kamera Android",
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "SmoothCam v6.0 (Liquid Glass) — Kamera Android Sinematik & Stabil",
+    title: "SmoothCam v6.0.1 (Liquid Glass) — Kamera Android Sinematik & Stabil",
     description:
       "Aplikasi kamera Android dengan antarmuka Liquid Glass, 8 mode kamera lengkap, Gallery & Editor bawaan, Horizon Lock 360°, dan kontrol manual Pro. Gratis untuk Android 8.0–17.",
     url: SITE_URL,
@@ -89,7 +89,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SmoothCam v6.0 (Liquid Glass) — Android Camera App",
+    title: "SmoothCam v6.0.1 (Liquid Glass) — Android Camera App",
     description:
       "8 mode kamera lengkap, Photo & Video Editor bawaan, bokeh sinematik real-time, Horizon Lock 360°, dan kontrol Pro manual untuk Android 8.0–17.",
   },
@@ -113,7 +113,7 @@ const STRUCTURED_DATA = {
       url: SITE_URL,
       name: "SmoothCam",
       description:
-        "Situs resmi aplikasi kamera Android SmoothCam v6.0 (Liquid Glass).",
+        "Situs resmi aplikasi kamera Android SmoothCam v6.0.1 (Liquid Glass).",
       inLanguage: ["id-ID", "en-US"],
     },
     {
@@ -144,7 +144,7 @@ const STRUCTURED_DATA = {
         "First-Launch Hardware Audit (Auto Lite Mode for entry-level devices and Full AI for flagships)",
         "ARM64 and 32-bit ARMv7 (armeabi-v7a) support",
       ],
-      releaseNotes: RELEASE_CHANGELOG_V60.join("; "),
+      releaseNotes: RELEASE_CHANGELOG_V601.join("; "),
       sameAs: [TELEGRAM_GROUP_URL, TELEGRAM_CHANNEL_URL],
     },
     {
@@ -153,18 +153,18 @@ const STRUCTURED_DATA = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "Apa itu SmoothCam v6.0 (Liquid Glass)?",
+          name: "Apa itu SmoothCam v6.0.1 (Liquid Glass)?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "SmoothCam v6.0 (Liquid Glass) adalah aplikasi kamera Android gratis dengan antarmuka efek kaca cair, 8 mode kamera lengkap, galeri dengan editor foto & video bawaan, Recycle Bin, UI 26 Mode, serta stabilisasi Horizon Lock 360°.",
+            text: "SmoothCam v6.0.1 (Liquid Glass) adalah aplikasi kamera Android gratis dengan antarmuka efek kaca cair, 8 mode kamera lengkap, galeri dengan editor foto & video bawaan, Recycle Bin, UI 26 Mode, serta stabilisasi Horizon Lock 360°.",
           },
         },
         {
           "@type": "Question",
-          name: "Android versi berapa saja yang didukung SmoothCam v6.0?",
+          name: "Android versi berapa saja yang didukung SmoothCam v6.0.1?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "SmoothCam v6.0 mendukung Android 8.0 (Oreo) hingga Android 17 terbaru, baik untuk perangkat 64-bit (ARM64) maupun 32-bit (ARMv7 / armeabi-v7a) dengan ukuran file sekitar 140 MB.",
+            text: "SmoothCam v6.0.1 mendukung Android 8.0 (Oreo) hingga Android 17 terbaru, baik untuk perangkat 64-bit (ARM64) maupun 32-bit (ARMv7 / armeabi-v7a) dengan ukuran file sekitar 155 MB.",
           },
         },
         {
@@ -172,7 +172,7 @@ const STRUCTURED_DATA = {
           name: "Di mana link download resmi dan komunitas Telegram SmoothCam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `File APK resmi SmoothCam v6.0 dapat diunduh melalui situs resmi ${SITE_URL}, dan komunitas resminya tersedia di grup Telegram ${TELEGRAM_GROUP_URL} serta channel update ${TELEGRAM_CHANNEL_URL}.`,
+            text: `File APK resmi SmoothCam v6.0.1 dapat diunduh melalui situs resmi ${SITE_URL}, dan komunitas resminya tersedia di grup Telegram ${TELEGRAM_GROUP_URL} serta channel update ${TELEGRAM_CHANNEL_URL}.`,
           },
         },
       ],

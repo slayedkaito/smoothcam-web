@@ -1,29 +1,30 @@
-# SmoothCam v6.0 (Liquid Glass)
+# SmoothCam v6.0.1 (V6.0 Next)
 
-SmoothCam adalah aplikasi kamera Android pro-grade dengan antarmuka efek kaca cair (Liquid Glass), stabilisasi video lengkap (Hardware EIS/OIS, Soft Gyro 4x, dan Horizon Lock 360°), mode Cinematic bokeh real-time, Portrait AI, kontrol manual Pro penuh (ISO, Shutter Speed, EV, WB, Manual Focus), dan 7 mode kamera utama.
+SmoothCam adalah aplikasi kamera Android pro-grade dengan antarmuka efek kaca cair (Liquid Glass), stabilisasi video lengkap (Hardware EIS/OIS, Soft Gyro 4x, dan Horizon Lock 360°), mode Cinematic bokeh real-time, Portrait AI, kontrol manual Pro penuh (ISO, Shutter Speed, EV, WB, Manual Focus), dan 8 mode kamera utama.
 
 ## Ringkasan Rilis Resmi
-- **Versi**: 6.0 Alpha (Liquid Glass)
+- **Versi**: 6.0.1 (V6.0 Next)
 - **Kompatibilitas**: Android 8.0 (Oreo) hingga Android 17 (ARM64 & ARMv7 32-bit)
-- **Ukuran APK**: 140 MB
+- **Ukuran APK**: 155 MB
 - **Lisensi / Harga**: Gratis, bebas iklan (Freeware)
-- **Website Resmi**: https://smoothcam.web.id/
-- **Link Download Resmi (APK v6.0 Alpha)**: https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0/SmoothCam_v6.0.Alpha_Elliowz.AmiaXf.1.apk
-- **SHA-256**: bc77ae7fd343df7b40e8ce3544f9aa8663e9d2c41c543be6138f711c28a721ad
-- **Build Unstable (v5.2)**: https://github.com/slayedkaito/smoothcam-web/releases/download/V5.2/SmoothCam_v5.2.Unstable._Elliowz.AmiaXf.apk
+- **Website Resmi (Satu-Satunya)**: https://smoothcam.web.id/
+- **Link Download Resmi (APK v6.0.1 / V6.0 Next)**: https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0.1/app-release.apk
+- **SHA-256**: 6de352bfbe6833cf7b4f389836777ed90134b7e467cc6b44519b5def3d49031f
+- **Donasi Developer**: https://saweria.co/elliowz
 
-## Changelog v6.0 (Alpha)
-- Pembaruan rilis v6.0 Alpha dengan peningkatan performa dan penyempurnaan fitur.
-- Penyempurnaan stabilitas kamera, antarmuka Liquid Glass, dan pemrosesan foto/video.
+## Archive APK Lama
+- **V6.0 Alpha 1**: https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0/SmoothCam_v6.0.Alpha_Elliowz.AmiaXf.1.apk
+- **V5.3**: https://github.com/slayedkaito/smoothcam-web/releases/download/V5.3/SmoothCam_v5.3_Elliowz.AmiaXf.1.apk
+- **V5.2 Unstable**: https://github.com/slayedkaito/smoothcam-web/releases/download/V5.2/SmoothCam_v5.2.Unstable._Elliowz.AmiaXf.apk
+- **V5.1**: https://github.com/slayedkaito/smoothcam-web/releases/download/V5.1/SmoothCam_v5.1_EllioWz.Amiaxf.apk
+- **V5 LTS**: https://github.com/slayedkaito/smoothcam-web/releases/download/V5.0/SmoothCam_v5_Elliowz.Amiaxf_arm64.apk
 
-## Mode Kamera Utama
-1. **Time-Lapse**: Kecepatan 2x, 5x, 10x, 15x, 30x, hingga 60x.
-2. **Slo-Mo**: Perekaman gerak lambat 120 fps / 240 fps pada perangkat yang mendukung.
-3. **Cinematic**: Video bokeh real-time dengan bukaan virtual f/1.4–f/16.0, rack focus sentuh, dan pelacakan wajah AI/Lite.
-4. **Video**: Perekaman 720p hingga 4K (24/25/30/60 fps) dengan Hardware EIS/OIS, Soft Gyro 4x, Horizon Lock ±45° & 360°, serta OEM EIS keys (Qualcomm, Samsung VDIS, OPPO/OnePlus/Realme).
-5. **Photo**: Rasio 4:3, 16:9, 1:1, Full, Live Motion Photo, HDR 3-shot otomatis, Liquid Glass Watermark, dan filter kamera autentik.
-6. **Portrait**: Foto potret dengan depth bokeh AI dan mode Lite ringan.
-7. **Pro**: Kontrol manual ISO, Shutter Speed, Exposure (EV), White Balance (WB), dan Manual Focus (MF) untuk foto maupun video.
+## Changelog v6.0.1 (V6.0 Next)
+- Customizable Flash Timing & Balanced EV: Separate sliders in the Flash menu for Flash 1 (150–1500 ms) and Flash 2 (20–250 ms) across rear LED and front screen flash, and raised 2nd-flash exposure slightly (-2.0 EV → -1.30 EV, up to 1/60s) for brighter, balanced shots without overexposure.
+- Low-Light Hot Pixel Detection & Camera2 Sharpening: Enabled Camera2 HOT_PIXEL_MODE_HIGH_QUALITY, STATISTICS_HOT_PIXEL_MAP_MODE, EDGE_MODE_HIGH_QUALITY, and NOISE_REDUCTION_MODE_HIGH_QUALITY automatically on low-light/Night captures and bursts, paired with an edge-safe software impulse hot-pixel suppressor in MediaProcessor.
+- LCH Color & Hue Control (All Photo Modes): Added perceptual Oklch (Lightness, Chroma, Hue) grading with a new LCH tab (spectrum Hue slider -180°..+180° + presets) working identically in live GPU preview and saved JPEGs across Photo, Portrait, Night, XPan, and Pro Photo.
+- Cleaner & Faster MiDaS Cinematic Engine: Added MiDaS speckle/hole cleanup and smoother foreground/background depth separation.
+- Known Bug: Soft EIS result still shaking; must increase EV in Live Photo mode because still broken.
 
 ## Komunitas & Kredit
 - **Grup Telegram**: https://t.me/smoothcam1

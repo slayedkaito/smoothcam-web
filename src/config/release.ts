@@ -20,10 +20,10 @@
  *    rebuild & deploy dalam ~1 menit).
  */
 export const DOWNLOAD_URL =
-  "https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0/SmoothCam_v6.0.Alpha_Elliowz.AmiaXf.1.apk";
+  "https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0.1/app-release.apk";
 
 export const DOWNLOAD_SHA256 =
-  "bc77ae7fd343df7b40e8ce3544f9aa8663e9d2c41c543be6138f711c28a721ad";
+  "6de352bfbe6833cf7b4f389836777ed90134b7e467cc6b44519b5def3d49031f";
 
 /**
  * Link download opsional untuk versi uji coba / eksperimental (v5.2 Unstable).
@@ -72,19 +72,49 @@ export const UNLOCK_QUERY_PARAM = "unlock";
  * Ringkasan informasi aplikasi SmoothCam v5.0.
  */
 export const APP_INFO = {
-  name: "SmoothCam v6.0",
-  edition: "Liquid Glass",
-  fullName: "SmoothCam v6.0 (Liquid Glass)",
-  version: "6.0",
+  name: "SmoothCam v6.0.1",
+  edition: "V6.0 Next",
+  fullName: "SmoothCam v6.0.1 (V6.0 Next)",
+  version: "6.0.1",
   platform: {
     id: "Android 8.0 (Oreo) – Android 17 terbaru",
     en: "Android 8.0 (Oreo) – Latest Android 17",
   },
-  apkSize: "140 MB",
+  apkSize: "155 MB",
 } as const;
 
-export const RELEASE_CHANGELOG_V60 = [
-  "SmoothCam v6.0 Alpha release (latest build & updates)",
-  "Includes v5.3 features (Gallery with Photo & Video Editor, Live Photo Adjust, Recycle Bin, UI 26 Mode)",
-  "General stability & performance improvements",
+export const RELEASE_CHANGELOG_V601 = [
+  "Customizable Flash Timing & Balanced EV: Separate sliders in Flash menu for Flash 1 (150–1500 ms) and Flash 2 (20–250 ms) across rear LED & front screen flash, plus raised 2nd-flash exposure (-2.0 EV → -1.30 EV, up to 1/60s).",
+  "Low-Light Hot Pixel Detection & Camera2 Sharpening: Auto-enabled HOT_PIXEL_MODE_HIGH_QUALITY, STATISTICS_HOT_PIXEL_MAP_MODE, EDGE_MODE_HIGH_QUALITY, and NOISE_REDUCTION_MODE_HIGH_QUALITY on low-light/Night & bursts, paired with edge-safe software impulse hot-pixel suppressor in MediaProcessor.",
+  "LCH Color & Hue Control (All Photo Modes): Perceptual Oklch grading with LCH tab (Hue -180°..+180° + presets) in live GPU preview and saved JPEGs across Photo, Portrait, Night, XPan, and Pro Photo.",
+  "Cleaner & Faster MiDaS Cinematic Engine: MiDaS speckle/hole cleanup and smoother foreground/background depth separation.",
+  "Known Bug: Soft EIS result still shaking; must increase EV in Live Photo mode because still broken.",
+] as const;
+
+export const ARCHIVE_RELEASES = [
+  {
+    label: "V6.0 Alpha 1",
+    url: "https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0/SmoothCam_v6.0.Alpha_Elliowz.AmiaXf.1.apk",
+    note: { id: "Build Alpha v6.0 sebelumnya (140 MB)", en: "Previous v6.0 Alpha build (140 MB)" },
+  },
+  {
+    label: "V5.3",
+    url: "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.3/SmoothCam_v5.3_Elliowz.AmiaXf.1.apk",
+    note: { id: "Gallery Editor, Live Photo Adjust, UI 26 Mode (119 MB)", en: "Gallery Editor, Live Photo Adjust, UI 26 Mode (119 MB)" },
+  },
+  {
+    label: "V5.2 Unstable",
+    url: "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.2/SmoothCam_v5.2.Unstable._Elliowz.AmiaXf.apk",
+    note: { id: "Uji coba • Custom EIS Session ID • Bug: Live Photo", en: "Experimental • Custom EIS Session ID • Bug: Live Photo" },
+  },
+  {
+    label: "V5.1",
+    url: "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.1/SmoothCam_v5.1_EllioWz.Amiaxf.apk",
+    note: { id: "ARM64 + ARMv7 (32-bit), Soft Gyro 4x", en: "ARM64 + ARMv7 (32-bit), Soft Gyro 4x" },
+  },
+  {
+    label: "V5 LTS",
+    url: "https://github.com/slayedkaito/smoothcam-web/releases/download/V5.0/SmoothCam_v5_Elliowz.Amiaxf_arm64.apk",
+    note: { id: "Rilis stabil perdana v5.0 (ARM64)", en: "Initial v5.0 stable release (ARM64)" },
+  },
 ] as const;

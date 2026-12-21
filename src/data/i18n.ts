@@ -64,6 +64,8 @@ export interface TranslationDictionary {
     donateTitle: string;
     donateDesc: string;
     donateCta: string;
+    archiveToggle: string;
+    archiveHint: string;
   };
   summary: {
     badge: string;
@@ -139,11 +141,11 @@ export interface TranslationDictionary {
 export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
   id: {
     marquee: [
-      "SMOOTHCAM v6.0 // LIQUID GLASS",
+      "SMOOTHCAM v6.0.1 // LIQUID GLASS",
       "RILIS 04 DESEMBER 2026 • 15:00 WIB",
       "HORIZON LOCK 360°",
       "CINEMATIC BOKEH f/1.4–f/16",
-      "ANDROID 8.0 – 17 • 140 MB",
+      "ANDROID 8.0 – 17 • 155 MB",
       "8 MODE KAMERA PRO",
       "FIRST-LAUNCH HARDWARE AUDIT",
     ],
@@ -166,11 +168,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       releasedBadge: "Sudah Dirilis!",
       previewBadge: "Mode Uji Coba (?unlock=1)",
       resetPreview: "Reset",
-      releasedHeadline: "SmoothCam v6.0 siap diunduh sekarang",
+      releasedHeadline: "SmoothCam v6.0.1 siap diunduh sekarang",
       releasedDesc:
-        "Pasang langsung di HP Android Anda (Android 8.0 Oreo hingga Android 17 terbaru • Ukuran 140 MB).",
-      downloadCta: "Download SmoothCam v6.0 (APK)",
-      trustLine: "Gratis • Bebas Iklan • 140 MB",
+        "Pasang langsung di HP Android Anda (Android 8.0 Oreo hingga Android 17 terbaru • Ukuran 155 MB).",
+      downloadCta: "Download SmoothCam v6.0.1 (APK)",
+      trustLine: "Gratis • Bebas Iklan • 155 MB",
       unstableCta: "Download v5.2 Unstable (APK)",
       unstableNote:
         "Uji coba (115,6 MB) • Baru: Custom EIS Session ID • Bug: Live Photo",
@@ -205,6 +207,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       donateDesc:
         "SmoothCam gratis dan bebas iklan. Jika aplikasi ini bermanfaat, Anda bisa traktir kopi atau dukung developer lewat Saweria.",
       donateCta: "Donasi via Saweria",
+      archiveToggle: "Archive APK Versi Lama (V5 LTS – V6.0 Alpha 1)",
+      archiveHint: "Pilih versi sebelumnya jika ingin downgrade atau uji kompatibilitas.",
     },
     summary: {
       badge: "Ringkasan Aplikasi",
@@ -214,7 +218,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       cards: [
         {
           label: "Nama Aplikasi",
-          value: "SmoothCam v6.0",
+          value: "SmoothCam v6.0.1",
           sub: "Edisi Liquid Glass",
         },
         {
@@ -224,7 +228,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         },
         {
           label: "Estimasi Ukuran",
-          value: "140 MB",
+          value: "155 MB",
           sub: "Ringan & siap dipasang",
         },
         {
@@ -239,7 +243,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       titleLead: "Satu Aplikasi untuk",
       titleAccent: "Semua Gaya Momen",
       subtitle:
-        "Klik setiap mode di bawah untuk melihat detail fitur dan simulasi pengaturannya di antarmuka SmoothCam v6.0.",
+        "Klik setiap mode di bawah untuk melihat detail fitur dan simulasi pengaturannya di antarmuka SmoothCam v6.0.1.",
       tabListAria: "Pilihan Mode Kamera SmoothCam",
       simPrefix: "Simulasi",
       ratioPrefix: "RASIO",
@@ -420,7 +424,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       auditBadge: "Pemeriksaan Spesifikasi Otomatis",
       auditTitle: "Menyesuaikan Kemampuan HP Sejak Pertama Dibuka",
       auditDesc:
-        "Saat pertama kali dibuka setelah di-install, SmoothCam v6.0 memeriksa kekuatan prosesor, grafis, RAM, sensor gerak, kemampuan perekam video, serta daftar lensa secara menyeluruh sebelum masuk ke kamera.",
+        "Saat pertama kali dibuka setelah di-install, SmoothCam v6.0.1 memeriksa kekuatan prosesor, grafis, RAM, sensor gerak, kemampuan perekam video, serta daftar lensa secara menyeluruh sebelum masuk ke kamera.",
       lightDeviceTitle: "Perangkat Ringan",
       lightDeviceDescPrefix: "Otomatis memakai",
       lightDeviceStrong: "Mode Lite",
@@ -524,9 +528,9 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
     },
     footer: {
       badge: "Tentang & Kredit Resmi",
-      title: "Di Balik Layar SmoothCam v6.0",
+      title: "Di Balik Layar SmoothCam v6.0.1",
       subtitle:
-        "Terima kasih kepada tim pengembang, penguji perangkat, dan seluruh pendukung yang mewujudkan rilis SmoothCam v6.0 (Liquid Glass).",
+        "Terima kasih kepada tim pengembang, penguji perangkat, dan seluruh pendukung yang mewujudkan rilis SmoothCam v6.0.1 (Liquid Glass).",
       communityLabel: "Komunitas & Update Resmi Telegram",
       joinGroup: "Gabung Grup Telegram (t.me/smoothcam1)",
       joinChannel: "Channel Update (t.me/smoothcam)",
@@ -538,11 +542,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
   },
   en: {
     marquee: [
-      "SMOOTHCAM v6.0 // LIQUID GLASS",
+      "SMOOTHCAM v6.0.1 // LIQUID GLASS",
       "RELEASING DEC 04, 2026 • 15:00 WIB (UTC+7)",
       "360° HORIZON LOCK",
       "REAL-TIME CINEMATIC BOKEH f/1.4–f/16",
-      "ANDROID 8.0 – 17 • 140 MB",
+      "ANDROID 8.0 – 17 • 155 MB",
       "8 PRO CAMERA MODES",
       "FIRST-LAUNCH HARDWARE AUDIT",
     ],
@@ -565,11 +569,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       releasedBadge: "Released Now!",
       previewBadge: "Preview Mode (?unlock=1)",
       resetPreview: "Reset",
-      releasedHeadline: "SmoothCam v6.0 is ready to download",
+      releasedHeadline: "SmoothCam v6.0.1 is ready to download",
       releasedDesc:
-        "Install directly on your Android device (Android 8.0 Oreo through latest Android 17 • 140 MB).",
-      downloadCta: "Download SmoothCam v6.0 (APK)",
-      trustLine: "Free • No Ads • 140 MB",
+        "Install directly on your Android device (Android 8.0 Oreo through latest Android 17 • 155 MB).",
+      downloadCta: "Download SmoothCam v6.0.1 (APK)",
+      trustLine: "Free • No Ads • 155 MB",
       unstableCta: "Download v5.2 Unstable (APK)",
       unstableNote:
         "Experimental (115.6 MB) • New: Custom EIS Session ID • Known bug: Live Photo",
@@ -604,6 +608,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       donateDesc:
         "SmoothCam is free and ad-free. If you enjoy using it, you can support the developers via Saweria.",
       donateCta: "Donate via Saweria",
+      archiveToggle: "Older APK Archive (V5 LTS – V6.0 Alpha 1)",
+      archiveHint: "Pick a previous release if you want to downgrade or test compatibility.",
     },
     summary: {
       badge: "App Overview",
@@ -613,7 +619,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       cards: [
         {
           label: "App Name",
-          value: "SmoothCam v6.0",
+          value: "SmoothCam v6.0.1",
           sub: "Liquid Glass Edition",
         },
         {
@@ -623,7 +629,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
         },
         {
           label: "Est. APK Size",
-          value: "140 MB",
+          value: "155 MB",
           sub: "Lightweight & fast install",
         },
         {
@@ -638,7 +644,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       titleLead: "One Camera App for",
       titleAccent: "Every Visual Story",
       subtitle:
-        "Click any mode below to inspect its capabilities and try the live SmoothCam v6.0 interface simulation.",
+        "Click any mode below to inspect its capabilities and try the live SmoothCam v6.0.1 interface simulation.",
       tabListAria: "SmoothCam Camera Mode Tabs",
       simPrefix: "Simulation",
       ratioPrefix: "RATIO",
@@ -819,7 +825,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       auditBadge: "First-Launch Hardware Audit",
       auditTitle: "Adapts Automatically to Your Phone's Power",
       auditDesc:
-        "On your very first launch after installation, SmoothCam v6.0 runs a complete check of your processor, GPU, RAM, motion sensors, video encoders, and camera lenses before opening the viewfinder.",
+        "On your very first launch after installation, SmoothCam v6.0.1 runs a complete check of your processor, GPU, RAM, motion sensors, video encoders, and camera lenses before opening the viewfinder.",
       lightDeviceTitle: "Entry & Mid-Range Phones",
       lightDeviceDescPrefix: "Automatically enables",
       lightDeviceStrong: "Lite Mode",
@@ -923,9 +929,9 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
     },
     footer: {
       badge: "About & Official Credits",
-      title: "Behind SmoothCam v6.0",
+      title: "Behind SmoothCam v6.0.1",
       subtitle:
-        "Huge thanks to the creators, device testers, and community supporters who made SmoothCam v6.0 (Liquid Glass) possible.",
+        "Huge thanks to the creators, device testers, and community supporters who made SmoothCam v6.0.1 (Liquid Glass) possible.",
       communityLabel: "Official Telegram Community & Updates",
       joinGroup: "Join Telegram Group (t.me/smoothcam1)",
       joinChannel: "Update Channel (t.me/smoothcam)",

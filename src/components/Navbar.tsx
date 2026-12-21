@@ -33,7 +33,7 @@ export default function Navbar() {
             SMOOTHCAM
           </span>
           <span className="font-mono text-[11px] font-medium text-[var(--fg-muted)]">
-            v6.0
+            v6.0.1
           </span>
         </a>
 

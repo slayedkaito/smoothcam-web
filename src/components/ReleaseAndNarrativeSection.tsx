@@ -2,9 +2,11 @@
 
 import { useMemo, useState, useSyncExternalStore } from "react";
 import {
+  Archive,
   ArrowRight,
   CalendarClock,
   CheckCircle2,
+  ChevronDown,
   Download,
   ExternalLink,
   FlaskConical,
@@ -18,16 +20,16 @@ import { useLanguage } from "@/components/LanguageProvider";
 import { Reveal } from "@/components/Reveal";
 import {
   APP_INFO,
+  ARCHIVE_RELEASES,
   DONATE_URL,
   DOWNLOAD_SHA256,
   DOWNLOAD_URL,
-  RELEASE_CHANGELOG_V60,
+  RELEASE_CHANGELOG_V601,
   RELEASE_DISPLAY_DATE,
   RELEASE_TIMESTAMP,
   TELEGRAM_CHANNEL_URL,
   TELEGRAM_GROUP_URL,
   UNLOCK_QUERY_PARAM,
-  UNSTABLE_DOWNLOAD_URL,
 } from "@/config/release";
 
 interface CountdownParts {
@@ -114,6 +116,7 @@ export default function ReleaseAndNarrativeSection() {
   );
   const mounted = nowMs !== null;
   const [placeholderNotice, setPlaceholderNotice] = useState(false);
+  const [archiveOpen, setArchiveOpen] = useState(false);
 
   const countdown = useMemo(
     () => computeCountdown(nowMs ?? TARGET_EPOCH_MS - 1),
@@ -260,20 +263,56 @@ export default function ReleaseAndNarrativeSection() {
                 </span>
               </div>
 
-              {/* Secondary smaller download button for v5.2 (Unstable) */}
-              <div className="flex flex-col items-start gap-2 pt-1 sm:flex-row sm:items-center sm:gap-3">
-                <a
-                  href={UNSTABLE_DOWNLOAD_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+              {/* Archive APK Dropdown for older versions */}
+              <div className="pt-1">
+                <button
+                  type="button"
+                  aria-expanded={archiveOpen}
+                  onClick={() => setArchiveOpen((prev) => !prev)}
                   className="inline-flex items-center gap-2 rounded-full border border-[var(--border-hairline)] bg-[var(--bg)] px-4 py-2 text-xs font-medium uppercase tracking-[0.06em] text-[var(--fg-secondary)] transition-colors duration-200 hover:border-[var(--border-strong)] hover:text-[var(--fg)]"
                 >
-                  <FlaskConical className="h-3.5 w-3.5" />
-                  <span>{t.hero.unstableCta}</span>
-                </a>
-                <span className="text-[11px] leading-snug text-[var(--fg-muted)]">
-                  {t.hero.unstableNote}
-                </span>
+                  <Archive className="h-3.5 w-3.5" />
+                  <span>{t.hero.archiveToggle}</span>
+                  <ChevronDown
+                    className={`h-3.5 w-3.5 transition-transform duration-200 ${
+                      archiveOpen ? "rotate-180" : ""
+                    }`}
+                  />
+                </button>
+
+                {archiveOpen && (
+                  <div className="mt-3 border border-[var(--border-hairline)] bg-[var(--bg)] p-3 sm:p-4">
+                    <p className="mb-3 text-[11px] text-[var(--fg-muted)]">
+                      {t.hero.archiveHint}
+                    </p>
+                    <ul className="divide-y divide-[var(--border-hairline)]">
+                      {ARCHIVE_RELEASES.map((item) => (
+                        <li
+                          key={item.label}
+                          className="flex flex-wrap items-center justify-between gap-2 py-2.5 first:pt-0 last:pb-0"
+                        >
+                          <div className="min-w-0">
+                            <div className="text-xs font-semibold text-[var(--fg)]">
+                              {item.label}
+                            </div>
+                            <div className="text-[11px] text-[var(--fg-muted)]">
+                              {item.note[locale]}
+                            </div>
+                          </div>
+                          <a
+                            href={item.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-[var(--border-strong)] px-3 py-1.5 text-[11px] font-medium uppercase tracking-[0.06em] text-[var(--fg)] transition-colors duration-200 hover:bg-[var(--fg)] hover:text-[var(--bg)]"
+                          >
+                            <Download className="h-3 w-3" />
+                            <span>APK</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
 
               {/* Developer Donation Box (Saweria) */}
@@ -418,20 +457,20 @@ export default function ReleaseAndNarrativeSection() {
             </div>
           </div>
 
-          {/* v6.0 Release Changelog */}
+          {/* v6.0.1 (V6.0 Next) Release Changelog */}
           <div className="mt-6 border-t border-[var(--border-hairline)] pt-5">
             <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
               <span className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--fg)]">
                 {locale === "id"
-                  ? "Changelog Rilis v6.0 (Alpha)"
-                  : "Release v6.0 (Alpha) Changelog"}
+                  ? "Changelog Rilis v6.0.1 (V6.0 Next)"
+                  : "Release v6.0.1 (V6.0 Next) Changelog"}
               </span>
               <span className="font-mono text-[11px] text-[var(--fg-muted)]">
                 ARM64 + ARMv7 (32-bit) • {APP_INFO.apkSize}
               </span>
             </div>
-            <ul className="grid gap-1.5 text-xs leading-relaxed text-[var(--fg-secondary)] sm:grid-cols-2">
-              {RELEASE_CHANGELOG_V60.map((entry) => (
+            <ul className="grid gap-2 text-xs leading-relaxed text-[var(--fg-secondary)]">
+              {RELEASE_CHANGELOG_V601.map((entry) => (
                 <li key={entry} className="flex items-start gap-2">
                   <span
                     aria-hidden="true"
