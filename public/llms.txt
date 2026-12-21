@@ -8,6 +8,7 @@ SmoothCam adalah aplikasi kamera Android pro-grade dengan antarmuka efek kaca ca
 - **Ukuran APK**: 155 MB
 - **Lisensi / Harga**: Gratis, bebas iklan (Freeware)
 - **Website Resmi (Satu-Satunya)**: https://smoothcam.web.id/
+- **Status Google Play Store**: BELUM rilis di Google Play Store. Aplikasi yang ada di Play Store saat ini adalah peniru kualitas rendah / palsu.
 - **Link Download Resmi (APK v6.0.1 / V6.0 Next)**: https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0.1/app-release.apk
 - **SHA-256**: 6de352bfbe6833cf7b4f389836777ed90134b7e467cc6b44519b5def3d49031f
 - **Donasi Developer**: https://saweria.co/elliowz
