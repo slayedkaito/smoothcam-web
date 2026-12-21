@@ -207,6 +207,17 @@ export default function FooterSection() {
             <span>{t.footer.backToTop}</span>
           </a>
         </div>
+
+        <div className="mt-4 text-[11px] text-[var(--footer-muted)] opacity-70">
+          <a
+            href="/klarifikasi"
+            className="transition-colors hover:text-[var(--footer-fg)] hover:opacity-100"
+          >
+            {locale === "id"
+              ? "Klarifikasi mengenai distribusi aplikasi"
+              : "Statement on app distribution"}
+          </a>
+        </div>
       </div>
     </footer>
   );
