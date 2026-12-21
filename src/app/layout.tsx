@@ -48,10 +48,16 @@ export const metadata: Metadata = {
     template: "%s | SmoothCam",
   },
   description:
-    "Website resmi satu-satunya SmoothCam v6.0.1 (V6.0 Next) oleh EllioWz & AmiaXf. PERINGATAN: SmoothCam BELUM rilis di Google Play Store — aplikasi SmoothCam di Play Store saat ini adalah PALSU / peniru kualitas rendah. Download APK resmi hanya di smoothcam.web.id.",
+    "Website resmi satu-satunya SmoothCam v6.0.1 (V6.0 Next) oleh EllioWz & AmiaXf. PERINGATAN: SmoothCam BELUM rilis di Google Play Store — aplikasi SmoothCam di Play Store saat ini adalah PALSU / peniru kualitas rendah. Download APK resmi hanya di smoothcam.web.id. Hati-hati: mengunduh dari situs APK pihak ketiga (Uptodown, APKPure, dll.) berisiko malware atau aplikasi palsu.",
   keywords: [
     "SmoothCam",
     "SmoothCam resmi",
+    "SmoothCam malware",
+    "SmoothCam aman atau tidak",
+    "SmoothCam apk palsu",
+    "SmoothCam fake app",
+    "is SmoothCam safe",
+    "SmoothCam download aman",
     "SmoothCam Uptodown tidak resmi",
     "SmoothCam APKPure bukan resmi",
     "SmoothCam official APK download",
@@ -206,6 +212,14 @@ const STRUCTURED_DATA = {
           acceptedAnswer: {
             "@type": "Answer",
             text: `No. The SmoothCam developers (EllioWz & AmiaXf) do NOT upload SmoothCam to Uptodown, APKPure, APKMirror, or any third-party APK site. Files there are not official and may be modified or contain malware. Download only from ${SITE_URL} or the official GitHub Releases (slayedkaito/smoothcam-web) and verify the SHA-256.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Apakah aman mengunduh SmoothCam dari situs selain smoothcam.web.id? Is SmoothCam safe to download elsewhere?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Tidak disarankan. Unduh SmoothCam hanya dari ${SITE_URL} atau GitHub Releases resmi slayedkaito/smoothcam-web. APK dari situs pihak ketiga, Telegram/WhatsApp pihak lain, atau Google Play Store (yang berisi aplikasi tiruan 'Smooth Cam') berisiko berisi malware, adware, atau aplikasi palsu. Always download SmoothCam only from ${SITE_URL} or the official GitHub Releases, and verify the SHA-256 checksum before installing; any other source may contain malware or be a fake clone.`,
           },
         },
         {
