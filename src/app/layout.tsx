@@ -248,6 +248,12 @@ export default function RootLayout({
       className={`dark ${spaceGrotesk.variable} ${plusJakarta.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable} scroll-smooth`}
     >
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "if(location.protocol==='http:'&&location.hostname==='smoothcam.web.id'){location.replace('https://smoothcam.web.id'+location.pathname+location.search+location.hash);}",
+          }}
+        />
         <link rel="preconnect" href="https://api.fontshare.com" />
         <link
           rel="stylesheet"
