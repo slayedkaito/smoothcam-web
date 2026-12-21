@@ -52,6 +52,9 @@ export const metadata: Metadata = {
   keywords: [
     "SmoothCam",
     "SmoothCam resmi",
+    "SmoothCam Uptodown tidak resmi",
+    "SmoothCam APKPure bukan resmi",
+    "SmoothCam official APK download",
     "SmoothCam Play Store palsu",
     "Smooth Cam walterblack1122",
     "walterblack1122 copycat",
@@ -187,6 +190,22 @@ const STRUCTURED_DATA = {
           acceptedAnswer: {
             "@type": "Answer",
             text: `No. SmoothCam has NOT been officially released on Google Play Store yet. The 'Smooth Cam' app by 'walterblack1122' on Google Play Store (1.5-star rating, Contains ads) is a fake, low-quality copycat that stole SmoothCam's name, copy, and screenshots. The only official ad-free website to download SmoothCam is ${SITE_URL}.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Apakah SmoothCam resmi ada di Uptodown, APKPure, atau situs APK lain?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `Tidak. Developer resmi SmoothCam (EllioWz & AmiaXf) TIDAK mengunggah SmoothCam ke Uptodown, APKPure, APKMirror, atau situs APK pihak ketiga mana pun. File di situs-situs tersebut bukan distribusi resmi dan bisa sudah dimodifikasi atau berisi malware. Unduh hanya dari ${SITE_URL} atau GitHub Releases resmi slayedkaito/smoothcam-web, lalu cocokkan SHA-256.`,
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is SmoothCam on Uptodown, APKPure, or other APK sites official?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: `No. The SmoothCam developers (EllioWz & AmiaXf) do NOT upload SmoothCam to Uptodown, APKPure, APKMirror, or any third-party APK site. Files there are not official and may be modified or contain malware. Download only from ${SITE_URL} or the official GitHub Releases (slayedkaito/smoothcam-web) and verify the SHA-256.`,
           },
         },
         {

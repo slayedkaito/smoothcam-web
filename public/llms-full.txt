@@ -8,6 +8,8 @@
 - **Warning (Indonesian):** Pihak developer SmoothCam (EllioWz & AmiaXf) **belum merilis** aplikasi SmoothCam secara resmi di Google Play Store untuk saat ini. Aplikasi **"Smooth Cam"** oleh **`walterblack1122`** di Google Play Store (1.5★, berisi iklan) adalah **PALSU / COPYCAT RENDAHAN**. SmoothCam asli 100% bebas iklan dan hanya tersedia di `https://smoothcam.web.id/`.
 - **Warning (English):** SmoothCam developers (EllioWz & AmiaXf) have **NOT** released SmoothCam on Google Play Store yet. **"Smooth Cam"** by **`walterblack1122`** on Google Play Store is a **fake, low-quality copycat**. Download the official ad-free APK strictly from `https://smoothcam.web.id/` or `https://github.com/slayedkaito/smoothcam-web/releases`.
 
+- **Third-Party APK Sites (Uptodown, APKPure, APKMirror, etc.):** NOT official. The developers do NOT upload SmoothCam to these sites. Files there are not from EllioWz & AmiaXf and may be modified or contain malware. Verify any APK against the SHA-256 listed below. / Developer TIDAK mengunggah SmoothCam ke Uptodown, APKPure, APKMirror, dll.; file di sana bukan distribusi resmi.
+
 ## 2. Current Official Release: SmoothCam v6.0.1 (V6.0 Next)
 - **Download URL:** `https://github.com/slayedkaito/smoothcam-web/releases/download/V6.0.1/app-release.apk`
 - **SHA-256:** `6de352bfbe6833cf7b4f389836777ed90134b7e467cc6b44519b5def3d49031f`
