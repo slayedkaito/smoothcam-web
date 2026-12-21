@@ -98,6 +98,7 @@ export default function FooterSection() {
                 { href: "#ringkasan", label: t.nav.summary },
                 { href: "#mode-kamera", label: t.nav.modes },
                 { href: "#keunggulan", label: t.nav.auditUx },
+                { href: "/download", label: "Download SmoothCam APK" },
               ].map((link) => (
                 <li key={link.href}>
                   <a

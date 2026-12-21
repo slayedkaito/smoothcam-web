@@ -44,7 +44,7 @@ const SITE_URL = "https://smoothcam.web.id";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "SmoothCam v6.0.1 (Liquid Glass) — Aplikasi Kamera Android Pro & Stabil",
+    default: "SmoothCam APK — Official Android Camera App v6.0.1 | Download SmoothCam",
     template: "%s | SmoothCam",
   },
   description:
