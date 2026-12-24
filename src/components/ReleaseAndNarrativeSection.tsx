@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState, useSyncExternalStore } from "react";
+import Link from "next/link";
 import {
   Archive,
   ArrowRight,
@@ -13,7 +14,6 @@ import {
   Heart,
   Megaphone,
   Send,
-  ShieldAlert,
   ShieldCheck,
 } from "lucide-react";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -414,18 +414,23 @@ export default function ReleaseAndNarrativeSection() {
             </div>
           )}
 
-          {/* Official Website Anti-Impersonation Warning */}
-          <div
-            role="alert"
-            className="mt-6 flex items-start gap-3 border border-amber-500/60 bg-amber-500/10 p-4 text-amber-950 dark:border-amber-400/45 dark:bg-amber-400/10 dark:text-amber-100"
-          >
-            <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-amber-600 dark:text-amber-300" />
-            <div className="space-y-1 text-xs leading-relaxed">
-              <div className="font-bold uppercase tracking-[0.12em]">
+          {/* Clean Editorial Distribution Notice */}
+          <div className="mt-6 flex flex-col justify-between gap-2.5 border-l-2 border-[var(--border-strong)] bg-[var(--bg)] px-4 py-3 text-xs leading-relaxed sm:flex-row sm:items-center sm:gap-4">
+            <div className="space-y-0.5">
+              <div className="font-semibold text-[var(--fg)]">
                 {t.hero.officialWarningTitle}
               </div>
-              <p className="opacity-90">{t.hero.officialWarningBody}</p>
+              <p className="text-[var(--fg-secondary)]">
+                {t.hero.officialWarningBody}
+              </p>
             </div>
+            <Link
+              href="/klarifikasi"
+              className="inline-flex shrink-0 items-center gap-1 font-medium text-[var(--fg)] underline-offset-4 hover:underline"
+            >
+              <span>{locale === "id" ? "Klarifikasi" : "Statement"}</span>
+              <ArrowRight className="h-3 w-3" />
+            </Link>
           </div>
 
           {/* Telegram Community & Channel Links */}
@@ -470,49 +475,33 @@ export default function ReleaseAndNarrativeSection() {
               </span>
             </div>
             <ul className="grid gap-2 text-xs leading-relaxed text-[var(--fg-secondary)]">
-              {RELEASE_CHANGELOG_V601.map((entry) => (
-                <li key={entry} className="flex items-start gap-2">
-                  <span
-                    aria-hidden="true"
-                    className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--fg)]"
-                  />
-                  <span>{entry}</span>
-                </li>
-              ))}
+              {RELEASE_CHANGELOG_V601.map((entry) => {
+                const isKnownBug = entry.toLowerCase().startsWith("known bug");
+                return (
+                  <li key={entry} className="flex items-start gap-2.5">
+                    <span
+                      aria-hidden="true"
+                      className={`mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full ${
+                        isKnownBug ? "bg-[var(--fg-muted)]" : "bg-[var(--fg)]"
+                      }`}
+                    />
+                    <span className={isKnownBug ? "text-[var(--fg-muted)]" : ""}>
+                      {entry}
+                    </span>
+                  </li>
+                );
+              })}
             </ul>
-            <div className="mt-3 break-all font-mono text-[10px] text-[var(--fg-muted)]">
-              SHA-256: <span className="select-all">{DOWNLOAD_SHA256}</span>
-            </div>
-          </div>
-
-          {/* Visible Official Verification & Play Store Status FAQ for SEO / AI Search */}
-          <div
-            id="verifikasi-resmi"
-            className="mt-6 grid gap-4 border-t border-[var(--border-hairline)] pt-5 text-xs leading-relaxed sm:grid-cols-2"
-          >
-            <div>
-              <h3 className="font-bold uppercase tracking-[0.1em] text-[var(--fg)]">
-                {locale === "id"
-                  ? "Apakah SmoothCam ada di Google Play Store?"
-                  : "Is SmoothCam on Google Play Store?"}
-              </h3>
-              <p className="mt-1.5 text-[var(--fg-secondary)]">
-                {locale === "id"
-                  ? "TIDAK. Developer resmi SmoothCam (EllioWz & AmiaXf) belum merilis SmoothCam di Google Play Store. Aplikasi 'Smooth Cam' oleh walterblack1122 di Play Store (rating 1.5★ & berisi iklan) adalah PENIRU / COPYCAT rendahan yang mencuri nama, deskripsi, dan screenshot kami."
-                  : "NO. The official SmoothCam developers (EllioWz & AmiaXf) have NOT released SmoothCam on Google Play Store yet. The 'Smooth Cam' listing by 'walterblack1122' on Play Store (1.5★, Contains ads) is a shameless low-quality COPYCAT that stole our name, description, and screenshots."}
-              </p>
-            </div>
-            <div>
-              <h3 className="font-bold uppercase tracking-[0.1em] text-[var(--fg)]">
-                {locale === "id"
-                  ? "Apa satu-satunya website resmi SmoothCam?"
-                  : "What is the only official SmoothCam website?"}
-              </h3>
-              <p className="mt-1.5 text-[var(--fg-secondary)]">
-                {locale === "id"
-                  ? "https://smoothcam.web.id/ adalah satu-satunya website resmi SmoothCam. Unduh APK asli hanya dari situs ini atau GitHub Releases resmi slayedkaito/smoothcam-web."
-                  : "https://smoothcam.web.id/ is the only official SmoothCam website. Download the genuine APK strictly from this site or our official GitHub Releases (slayedkaito/smoothcam-web)."}
-              </p>
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[10px] text-[var(--fg-muted)]">
+              <span className="break-all font-mono">
+                SHA-256: <span className="select-all">{DOWNLOAD_SHA256}</span>
+              </span>
+              <Link
+                href="/download"
+                className="shrink-0 font-medium text-[var(--fg-secondary)] underline-offset-4 hover:text-[var(--fg)] hover:underline"
+              >
+                {locale === "id" ? "Panduan instalasi →" : "Install guide →"}
+              </Link>
             </div>
           </div>
         </div>

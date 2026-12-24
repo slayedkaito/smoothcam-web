@@ -83,10 +83,9 @@ export default function DownloadPage() {
             Download SmoothCam APK
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-[var(--fg-secondary)] sm:text-base">
-            Official SmoothCam camera app for Android {APP_INFO.platform.en}.
-            Version {APP_INFO.version}, {APP_INFO.apkSize}, free and ad-free,
-            by EllioWz &amp; AmiaXf. / Aplikasi kamera SmoothCam resmi untuk
-            Android, gratis dan bebas iklan.
+            Official SmoothCam camera app for {APP_INFO.platform.en}. Version{" "}
+            {APP_INFO.version} • {APP_INFO.apkSize} • Free &amp; ad-free by
+            EllioWz &amp; AmiaXf.
           </p>
 
           <a
@@ -127,7 +126,7 @@ export default function DownloadPage() {
           </ul>
 
           <h2 className="mt-12 font-display text-2xl font-bold uppercase tracking-[-0.03em]">
-            Older versions / Versi lama
+            Archive
           </h2>
           <ul className="mt-4 divide-y divide-[var(--border-hairline)] text-sm">
             {ARCHIVE_RELEASES.map((item) => (

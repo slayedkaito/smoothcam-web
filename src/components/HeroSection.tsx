@@ -1,6 +1,7 @@
 "use client";
 
-import { ArrowDown, ShieldAlert } from "lucide-react";
+import Link from "next/link";
+import { ArrowDown, ShieldCheck } from "lucide-react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { APP_INFO } from "@/config/release";
 
@@ -55,11 +56,14 @@ export default function HeroSection() {
           {t.hero.tagline}
         </p>
 
-        {/* Official Website Anti-Impersonation Notice */}
-        <div className="hero-echo-fg mt-6 inline-flex max-w-2xl items-center gap-2 rounded-full border border-amber-500/50 bg-amber-500/10 px-4 py-2 text-left text-[11px] font-semibold tracking-wide text-amber-800 dark:border-amber-400/40 dark:bg-amber-400/10 dark:text-amber-300 sm:text-xs">
-          <ShieldAlert className="h-4 w-4 shrink-0" />
+        {/* Subtle Official Website Notice */}
+        <Link
+          href="/klarifikasi"
+          className="hero-echo-fg mt-6 inline-flex items-center gap-2 rounded-full border border-[var(--border-hairline)] bg-[var(--bg-elevated)]/60 px-3.5 py-1.5 text-[11px] font-medium tracking-[0.04em] text-[var(--fg-secondary)] transition-colors duration-200 hover:border-[var(--border-strong)] hover:text-[var(--fg)]"
+        >
+          <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-[var(--fg-muted)]" />
           <span>{t.hero.officialWarningShort}</span>
-        </div>
+        </Link>
       </div>
 
       {/* Bottom: Minimal Cinematic Scroll Prompt leading down to Countdown */}
