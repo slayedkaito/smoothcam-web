@@ -1,4 +1,5 @@
 import CameraModesSection from "@/components/CameraModesSection";
+import FaqSection from "@/components/FaqSection";
 import FooterSection from "@/components/FooterSection";
 import HeroSection from "@/components/HeroSection";
 import { LanguageProvider } from "@/components/LanguageProvider";
@@ -20,6 +21,7 @@ export default function HomePage() {
             <ShowcaseGridSection />
             <CameraModesSection />
             <SmartFeaturesSection />
+            <FaqSection />
           </main>
           <FooterSection />
         </div>
