@@ -36,6 +36,11 @@ export const UNSTABLE_DOWNLOAD_URL =
  */
 export const DONATE_URL = "https://saweria.co/elliowz";
 
+/**
+ * Link web app pendamping resmi (LUT Studio).
+ */
+export const LUT_STUDIO_URL = "https://lutstudio.netlify.app/";
+
 export const UNSTABLE_VERSION = {
   version: "5.2",
   apkSize: "115.6 MB",

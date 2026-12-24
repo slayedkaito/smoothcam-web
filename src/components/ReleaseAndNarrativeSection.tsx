@@ -24,6 +24,7 @@ import {
   DONATE_URL,
   DOWNLOAD_SHA256,
   DOWNLOAD_URL,
+  LUT_STUDIO_URL,
   RELEASE_CHANGELOG_V601,
   RELEASE_DISPLAY_DATE,
   RELEASE_TIMESTAMP,
@@ -505,6 +506,34 @@ export default function ReleaseAndNarrativeSection() {
             </div>
           </div>
         </div>
+      </Reveal>
+
+      {/* Companion Web App Card (LUT Studio) */}
+      <Reveal delayMs={120} className="mx-auto mt-5 max-w-4xl">
+        <a
+          href={LUT_STUDIO_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group flex flex-col justify-between gap-4 border border-[var(--border-hairline)] bg-[var(--bg-elevated)] px-6 py-5 transition-colors duration-200 hover:border-[var(--border-strong)] sm:flex-row sm:items-center sm:px-8"
+        >
+          <div className="space-y-1">
+            <div className="text-[11px] font-medium uppercase tracking-[0.18em] text-[var(--fg-muted)]">
+              {locale === "id" ? "Web App Lain dari Kami" : "Another Web App by Us"}
+            </div>
+            <div className="font-display text-lg font-bold tracking-[-0.02em] text-[var(--fg)]">
+              LUT Studio
+            </div>
+            <p className="text-xs leading-relaxed text-[var(--fg-secondary)]">
+              {locale === "id"
+                ? "Buat, atur, dan ekspor LUT warna langsung dari browser untuk hasil foto dan video SmoothCam."
+                : "Create, tweak, and export color LUTs directly in your browser for SmoothCam photos and videos."}
+            </p>
+          </div>
+          <span className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-[var(--border-strong)] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.08em] text-[var(--fg)] transition-colors duration-200 group-hover:bg-[var(--fg)] group-hover:text-[var(--bg)]">
+            <span>{locale === "id" ? "Buka LUT Studio" : "Open LUT Studio"}</span>
+            <ExternalLink className="h-3.5 w-3.5" />
+          </span>
+        </a>
       </Reveal>
 
       {/* 3-Column Philosophy / App Summary Grid (32px gaps, bold H3 + light body) */}
